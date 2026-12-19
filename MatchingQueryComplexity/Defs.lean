@@ -126,8 +126,8 @@ noncomputable def detCost {m : Model} {n : ℕ} (S : DetStrategy m n) (M : Match
 def detReconstructs {m : Model} {n : ℕ} (S : DetStrategy m n) (M : Matching m n) : Prop :=
   ∃ k s h, detRun S M k = .halted s h (some M)
 
-/-- `S` clears `M`: every pair `{x, M(x)}` receives a positive (`yes`) query before
-`S` halts. -/
+/-- `S` clears `M`: every true edge `{x, M(x)}` receives a positive (`yes`) query at some
+finite step `j` (even if `S` continues querying indefinitely rather than halting). -/
 def detCleared {m : Model} {n : ℕ} (S : DetStrategy m n) (M : Matching m n) : Prop :=
   ∀ x : Fin (2 * n), ∃ j : ℕ, ∃ q : Fin (2 * n) × Fin (2 * n),
     detQueryAt S M j = some q ∧

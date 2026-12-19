@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "MatchingQueryComplexity",
   "discipline": "tcs",
-  "sources_sha256": "454f4828add3223232657488813a35753d5461864576b5972575826497502408",
+  "sources_sha256": "ec145bf8708fbee6a1e5aeba7b296ce3dc1dd87276ac2376663dfc9161e3a01b",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -432,5 +432,6 @@
       "fidelity": "qualified",
       "notes": "Strict ofReal(x) < cost excludes ties and includes infinite cost. Negative x would be clipped to zero, changing the event for zero-cost runs. C5 always uses x=A_n+u≥1."
     }
-  ]
+  ],
+  "shipped_source_files": 9
 }
