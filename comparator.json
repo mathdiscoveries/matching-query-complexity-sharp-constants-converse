@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MatchingQueryComplexity.reconstruction_lower_tail",
+    "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound",
+    "MatchingQueryComplexity.clearing_lower_tail",
+    "MatchingQueryComplexity.clearing_expected_cost_lower_bound",
+    "MatchingQueryComplexity.clearing_upper_bound_exists",
+    "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost",
+    "MatchingQueryComplexity.worst_case_query_cap_window",
+    "MatchingQueryComplexity.exponential_decay_below_threshold",
+    "MatchingQueryComplexity.worst_input_expected_cost_tradeoff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

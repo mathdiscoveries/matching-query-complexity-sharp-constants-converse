@@ -1,0 +1,71 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstruction",
+  "description": "Standalone Lean 4.35 + Mathlib formalization proving all 9 compared theorems unconditionally for randomized edge-query matching reconstruction on 2n vertices with known sides (c = 1, K_{n,n}) or unrestricted pairings (c = 2, K_{2n}): exponential strong converses and expected-cost lower bounds in both the reconstruction and clearing models, a single randomized clearing strategy with exact expected cost A_n = n + (c/4)n(n-1) and sub-Gaussian upper tail, the exact clearing-model optimum A_n, an O(n^{3/2}) transition-window upper bound around (c/4)n^2, exponential decay below threshold, and the s(c/4)n^2 + O(n) expected-cost tradeoff. Zero sorry in Solution.lean and the proved library (Challenge.lean holds the 9 intentional Palomar Comparator sorry placeholders), zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "combinatorics",
+    "matching reconstruction",
+    "query complexity",
+    "strong converse",
+    "switching method"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2507.03151",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1712.01330",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1509.00844",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1605.03643",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1706.07719",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2110.14521",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2505.05009",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.02176",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

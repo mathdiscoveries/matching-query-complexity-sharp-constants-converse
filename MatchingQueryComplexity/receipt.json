@@ -1,0 +1,2871 @@
+{
+  "status": "PASS",
+  "verify_file": "MatchingQueryComplexity/Verify.lean",
+  "print_axioms_statements": 157,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 58,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.AVal",
+      "snippet": "(r : ℝ) + (m.c : ℝ) * (r : ℝ) * ((r : ℝ) - 1) / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 58,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.AVal",
+      "snippet": "(r : ℝ) + (m.c : ℝ) * (r : ℝ) * ((r : ℝ) - 1) / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 167,
+      "kind": "junk_value_api",
+      "declaration": "MatchingQueryComplexity.clearProbOn",
+      "api": ".toReal",
+      "snippet": "(R.μ {ω | detCleared (R.strat ω) M}).toReal",
+      "details": [
+        ".toReal",
+        "ENNReal.toReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+      "snippet": "Real.exp (- (AVal m n - (t : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+      "snippet": "Real.exp (- (AVal m n - (t : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 239,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.clearing_upper_bound_exists",
+      "snippet": "Real.exp (- u ^ 2 / (2 * (n : ℝ) * AVal m n)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 128,
+      "kind": "junk_value_api",
+      "declaration": "MatchingQueryComplexity.detCost",
+      "api": "∑'",
+      "snippet": "∑' j : ℕ, if (detQueryAt S M j).isSome then (1 : ENNReal) else 0",
+      "details": [
+        "∑'",
+        "tsum"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 187,
+      "kind": "junk_value_api",
+      "declaration": "MatchingQueryComplexity.exceedProbOn",
+      "api": ".toReal",
+      "snippet": "(R.μ {ω | ENNReal.ofReal x < detCost (R.strat ω) M}).toReal",
+      "details": [
+        ".toReal",
+        "ENNReal.toReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 284,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "snippet": "(t : ℝ) ≤ (1 - ε) * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4) →",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 284,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "snippet": "(t : ℝ) ≤ (1 - ε) * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4) →",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 54,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.kVal",
+      "snippet": "1 + m.c * (r - 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 157,
+      "kind": "junk_value_api",
+      "declaration": "MatchingQueryComplexity.reconstructProbOn",
+      "api": ".toReal",
+      "snippet": "(R.μ {ω | detReconstructs (R.strat ω) M}).toReal",
+      "details": [
+        ".toReal",
+        "ENNReal.toReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 198,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "snippet": "Real.exp (- (AVal m n - (t : ℝ) - (n : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 198,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "snippet": "Real.exp (- (AVal m n - (t : ℝ) - (n : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 172,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.uniformClearProb",
+      "snippet": "(∑ M : Matching m n, clearProbOn R M) / (Fintype.card (Matching m n) : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 182,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.uniformExpectedCost",
+      "snippet": "(∑ M : Matching m n, expectedCostOn R M) / (Fintype.card (Matching m n) : ENNReal)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.uniformReconstructProb",
+      "snippet": "(∑ M : Matching m n, reconstructProbOn R M) / (Fintype.card (Matching m n) : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 269,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "snippet": "(m.c : ℝ) * (n : ℝ) ^ 2 / 4 - C * (n : ℝ) ^ (3 / 2 : ℝ) ≤ (t : ℝ)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 269,
+      "kind": "nat_truncating_sub",
+      "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "snippet": "(m.c : ℝ) * (n : ℝ) ^ 2 / 4 - C * (n : ℝ) ^ (3 / 2 : ℝ) ≤ (t : ℝ)) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 302,
+      "kind": "division_operator",
+      "declaration": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+      "snippet": "ENNReal.ofReal (s * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4)) ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "MatchingQueryComplexity",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "MatchingQueryComplexity/Sanity.lean",
+  "source_files": 9,
+  "sources_sha256": "454f4828add3223232657488813a35753d5461864576b5972575826497502408",
+  "per_file_sha256": {
+    "MatchingQueryComplexity.lean": "7a7204fdd8e16b2b3acac880de447bb50d07a11461e9c1001f4374ee5c6f4dfc",
+    "MatchingQueryComplexity/Analytics.lean": "aa4c35cbf26d0f1992764b2f3dcbd967b5789e0db0ea55f9a29e1fcc02c0acbc",
+    "MatchingQueryComplexity/Corollaries.lean": "fdc0f7f695d3260814401b6e16c013dfb531f98549de47f2a2346feda66f0ac7",
+    "MatchingQueryComplexity/Defs.lean": "f101a68dfb03e37e81a2e90763b2cf9ccbbfe3a3f7eabd85b3496d28d926da75",
+    "MatchingQueryComplexity/LowerBounds.lean": "189eab708a6cf4b813fbdc6f35f7ac24fdfecf0e35b6165d0873af81d05f0519",
+    "MatchingQueryComplexity/ResidualGraph.lean": "cf22e7e821615d863b4b6f942d87d44c3a89d67dfcb774737046b6e8e5d10b5b",
+    "MatchingQueryComplexity/Sanity.lean": "354f9da81bc7499271bf12206014c0d60d3c3bb92688cae0d8fcac145f5542a9",
+    "MatchingQueryComplexity/UpperBounds.lean": "bdf2fef777280812c8813a6306551d53e49b3ec9573117d208aad1362ec6f6cc",
+    "MatchingQueryComplexity/Verify.lean": "706b29e821c6ee871734ef4d32838be1b9f05ff8acf6b85a71abd49bdec38270"
+  },
+  "inputs_sha256": {
+    "MatchingQueryComplexity/Verify.lean": "706b29e821c6ee871734ef4d32838be1b9f05ff8acf6b85a71abd49bdec38270",
+    "MatchingQueryComplexity.lean": "7a7204fdd8e16b2b3acac880de447bb50d07a11461e9c1001f4374ee5c6f4dfc",
+    "MatchingQueryComplexity/Analytics.lean": "aa4c35cbf26d0f1992764b2f3dcbd967b5789e0db0ea55f9a29e1fcc02c0acbc",
+    "MatchingQueryComplexity/Corollaries.lean": "fdc0f7f695d3260814401b6e16c013dfb531f98549de47f2a2346feda66f0ac7",
+    "MatchingQueryComplexity/Defs.lean": "f101a68dfb03e37e81a2e90763b2cf9ccbbfe3a3f7eabd85b3496d28d926da75",
+    "MatchingQueryComplexity/LowerBounds.lean": "189eab708a6cf4b813fbdc6f35f7ac24fdfecf0e35b6165d0873af81d05f0519",
+    "MatchingQueryComplexity/ResidualGraph.lean": "cf22e7e821615d863b4b6f942d87d44c3a89d67dfcb774737046b6e8e5d10b5b",
+    "MatchingQueryComplexity/UpperBounds.lean": "bdf2fef777280812c8813a6306551d53e49b3ec9573117d208aad1362ec6f6cc",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "79b9dd1a8f29ecf99b6aaaab3fb758336657c7b0a41acec2051d0ae0c4969ca1"
+  },
+  "per_file_code_signatures": {
+    "MatchingQueryComplexity.lean": {
+      "code_sha256": "f79c7e089dfe8d0cfeeb6fc132db83f26fbf318576a03b7067ddeb0f96ae52a4",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/Analytics.lean": {
+      "code_sha256": "fefdae2a6c7eeeeea8f83461f260305a39d190d97bd3b51e85a8fe3e43f03e22",
+      "code_lines": 444,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          370,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/Corollaries.lean": {
+      "code_sha256": "9734c0e1364d0294b2d5d72b6731633fdb0973866f026038089f837e4e4f2af1",
+      "code_lines": 320,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          209,
+          false,
+          "mod_doc"
+        ],
+        [
+          209,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/Defs.lean": {
+      "code_sha256": "7780c10fe9a943f70bab123bc30a03b91a4352d497ba3d6c939fd41105e4edb4",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/LowerBounds.lean": {
+      "code_sha256": "35501a54b314d536e5046549746ab406a9ba1fae94c2adc2e2272036ccac77fe",
+      "code_lines": 1948,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          383,
+          false,
+          "decl_doc"
+        ],
+        [
+          451,
+          false,
+          "mod_doc"
+        ],
+        [
+          451,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          461,
+          false,
+          "decl_doc"
+        ],
+        [
+          646,
+          false,
+          "decl_doc"
+        ],
+        [
+          706,
+          false,
+          "decl_doc"
+        ],
+        [
+          761,
+          false,
+          "decl_doc"
+        ],
+        [
+          861,
+          false,
+          "decl_doc"
+        ],
+        [
+          941,
+          false,
+          "mod_doc"
+        ],
+        [
+          941,
+          false,
+          "decl_doc"
+        ],
+        [
+          990,
+          false,
+          "decl_doc"
+        ],
+        [
+          1000,
+          false,
+          "decl_doc"
+        ],
+        [
+          1365,
+          false,
+          "decl_doc"
+        ],
+        [
+          1382,
+          false,
+          "decl_doc"
+        ],
+        [
+          1403,
+          false,
+          "mod_doc"
+        ],
+        [
+          1702,
+          false,
+          "mod_doc"
+        ],
+        [
+          1741,
+          false,
+          "decl_doc"
+        ],
+        [
+          1791,
+          false,
+          "decl_doc"
+        ],
+        [
+          1834,
+          false,
+          "decl_doc"
+        ],
+        [
+          1904,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/ResidualGraph.lean": {
+      "code_sha256": "d98627c2e07ccef3b61c7c4c5af0c2cbc1d000019b2da6491844e829fc6fd0cb",
+      "code_lines": 1023,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "mod_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "mod_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          480,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          787,
+          false,
+          "mod_doc"
+        ],
+        [
+          787,
+          false,
+          "decl_doc"
+        ],
+        [
+          789,
+          false,
+          "decl_doc"
+        ],
+        [
+          893,
+          false,
+          "decl_doc"
+        ],
+        [
+          928,
+          false,
+          "decl_doc"
+        ],
+        [
+          984,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/Sanity.lean": {
+      "code_sha256": "2d3d159b0c13760d8a01c3a7bab0f25e497a4722065a0220e24f9434844eecd9",
+      "code_lines": 311,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/UpperBounds.lean": {
+      "code_sha256": "22846c5fd7fa4f061ea208aee4844f2baaf76be75528334bcdb33003267e44a5",
+      "code_lines": 1114,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "mod_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "mod_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          400,
+          false,
+          "decl_doc"
+        ],
+        [
+          647,
+          false,
+          "mod_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          877,
+          false,
+          "decl_doc"
+        ],
+        [
+          895,
+          false,
+          "mod_doc"
+        ],
+        [
+          895,
+          false,
+          "decl_doc"
+        ],
+        [
+          967,
+          false,
+          "decl_doc"
+        ],
+        [
+          1030,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "MatchingQueryComplexity/Verify.lean": {
+      "code_sha256": "f0e2e713818cd3b24dcb7c6ecafd1f23b7adc694b79e48df73a2acc827ac576c",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "79b9dd1a8f29ecf99b6aaaab3fb758336657c7b0a41acec2051d0ae0c4969ca1",
+    "lakefile.toml": "713c1a3907e411504f6a9c02a8fdd4032477232ac765f2e849bfa4a6f2bb221d"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "MatchingQueryComplexity.Sanity.sanity_neg_trivial_reconstructProbOn",
+      "MatchingQueryComplexity.Sanity.clearing_expected_cost_lower_bound_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_detReconstructs_greedy",
+      "MatchingQueryComplexity.Sanity.exponential_decay_below_threshold_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_self",
+      "MatchingQueryComplexity.Sanity.sanity_pos_uniformExpectedCost_greedy",
+      "MatchingQueryComplexity.Sanity.sanity_pos_model_c_knownSides",
+      "MatchingQueryComplexity.Sanity.sanity_neg_action_query_ne_halt",
+      "MatchingQueryComplexity.Sanity.clearing_upper_bound_exists_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_detCleared_greedy",
+      "MatchingQueryComplexity.Sanity.clearing_lower_tail_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_neg_model_c_unrestricted",
+      "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides",
+      "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer",
+      "MatchingQueryComplexity.Sanity.reconstruction_lower_tail_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_action_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_kVal_knownSides",
+      "MatchingQueryComplexity.Sanity.sanity_neg_detCost_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_detRun_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_trivial_exceedProbOn",
+      "MatchingQueryComplexity.Sanity.reconstruction_expected_cost_lower_bound_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_neg_AVal_unrestricted",
+      "MatchingQueryComplexity.Sanity.sanity_neg_trivial_clearProbOn",
+      "MatchingQueryComplexity.Sanity.sanity_pos_trivial_exceedProbOn",
+      "MatchingQueryComplexity.Sanity.sanity_neg_trivial_expectedCostOn",
+      "MatchingQueryComplexity.Sanity.sanity_pos_AVal_knownSides",
+      "MatchingQueryComplexity.Sanity.sanity_pos_detCost_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_uniformExpectedCost_trivial",
+      "MatchingQueryComplexity.Sanity.sanity_neg_edgeAnswer",
+      "MatchingQueryComplexity.Sanity.worst_case_query_cap_window_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_greedy_reconstructProbOn",
+      "MatchingQueryComplexity.Sanity.worst_input_expected_cost_tradeoff_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_detRun_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_detQueryAt_halt",
+      "MatchingQueryComplexity.Sanity.sanity_neg_runState_running_ne_halted",
+      "MatchingQueryComplexity.Sanity.sanity_neg_detReconstructs_halt",
+      "MatchingQueryComplexity.Sanity.sanity_pos_uniformReconstructProb_greedy",
+      "MatchingQueryComplexity.Sanity.sanity_pos_kVal_unrestricted",
+      "MatchingQueryComplexity.Sanity.sanity_neg_uniformClearProb_trivial",
+      "MatchingQueryComplexity.Sanity.sanity_pos_detQueryAt_halt",
+      "MatchingQueryComplexity.Sanity.clearing_optimal_worst_input_expected_cost_nonvacuous",
+      "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides",
+      "MatchingQueryComplexity.Sanity.sanity_pos_runState_running",
+      "MatchingQueryComplexity.Sanity.sanity_pos_greedy_clearProbOn",
+      "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_unrestricted",
+      "MatchingQueryComplexity.Sanity.sanity_neg_detCleared_halt",
+      "MatchingQueryComplexity.Sanity.sanity_pos_greedy_expectedCostOn",
+      "MatchingQueryComplexity.Sanity.sanity_neg_uniformReconstructProb_trivial",
+      "MatchingQueryComplexity.Sanity.sanity_pos_uniformClearProb_greedy"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 19,
+    "negative_tests": 19,
+    "errors": []
+  },
+  "declarations_verified": 157,
+  "axioms_stdout_sha256": "b108b53beaf1b8d98b68359c837728e8e49560c6780b1dcfbaf2c685347e35b4",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "MatchingQueryComplexity.Model.c_pos": "∀ (m : MatchingQueryComplexity.Model), instLTNat.lt 0 m.c",
+      "MatchingQueryComplexity.Model.c_le_two": "∀ (m : MatchingQueryComplexity.Model), instLENat.le m.c 2",
+      "MatchingQueryComplexity.Matching.invol": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x : Fin (instHMul.hMul 2 n)), Eq (M.val (M.val x)) x",
+      "MatchingQueryComplexity.Matching.allowed": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x : Fin (instHMul.hMul 2 n)), Eq (MatchingQueryComplexity.allowedPair m x (M.val x)) Bool.true",
+      "MatchingQueryComplexity.Matching.mate_eq_iff": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x y : Fin (instHMul.hMul 2 n)), Iff (Eq (M.val x) y) (Eq (M.val y) x)",
+      "MatchingQueryComplexity.Matching.injective": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n), Function.Injective M.val",
+      "MatchingQueryComplexity.mkEdge_endpoints": "∀ {n : Nat} (x y : Fin (instHMul.hMul 2 n)),   Or (And (Eq (MatchingQueryComplexity.mkEdge x y).fst x) (Eq (MatchingQueryComplexity.mkEdge x y).snd y))     (And (Eq (MatchingQueryComplexity.mkEdge x y).fst y) (Eq (MatchingQueryComplexity.mkEdge x y).snd x))",
+      "MatchingQueryComplexity.mkEdge_mem_pair": "∀ {n : Nat} (x y : Fin (instHMul.hMul 2 n)),   Or (Eq (MatchingQueryComplexity.mkEdge x y).fst x) (Eq (MatchingQueryComplexity.mkEdge x y).snd x)",
+      "MatchingQueryComplexity.reconstruction_lower_tail": "∀ (m : MatchingQueryComplexity.Model) (n t : Nat),   instLENat.le 1 n →     ∀ (R : MatchingQueryComplexity.RandStrategy m n),       (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n),           ENNReal.instLE.le (MatchingQueryComplexity.detCost (R.strat ω) M) t.cast) →         Real.instLT.lt (instHAdd.hAdd t.cast n.cast) (MatchingQueryComplexity.AVal m n) →           Real.instLE.le (MatchingQueryComplexity.uniformReconstructProb R)             (Real.exp               (instHDiv.hDiv                 (Real.instNeg.neg                   (instHPow.hPow (instHSub.hSub (instHSub.hSub (MatchingQueryComplexity.AVal m n) t.cast) n.cast) 2))                 (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n))))",
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   instLENat.le 1 n →     ∀ (R : MatchingQueryComplexity.RandStrategy m n),       ENNReal.instLE.le         (ENNReal.ofReal           (instHMul.hMul (MatchingQueryComplexity.uniformReconstructProb R) (MatchingQueryComplexity.AVal m n)))         (instHAdd.hAdd (MatchingQueryComplexity.uniformExpectedCost R) n.cast)",
+      "MatchingQueryComplexity.clearing_lower_tail": "∀ (m : MatchingQueryComplexity.Model) (n t : Nat),   instLENat.le 1 n →     ∀ (R : MatchingQueryComplexity.RandStrategy m n),       (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n),           ENNReal.instLE.le (MatchingQueryComplexity.detCost (R.strat ω) M) t.cast) →         Real.instLT.lt t.cast (MatchingQueryComplexity.AVal m n) →           Real.instLE.le (MatchingQueryComplexity.uniformClearProb R)             (Real.exp               (instHDiv.hDiv                 (Real.instNeg.neg (instHPow.hPow (instHSub.hSub (MatchingQueryComplexity.AVal m n) t.cast) 2))                 (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n))))",
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   instLENat.le 1 n →     ∀ (R : MatchingQueryComplexity.RandStrategy m n),       ENNReal.instLE.le         (ENNReal.ofReal (instHMul.hMul (MatchingQueryComplexity.uniformClearProb R) (MatchingQueryComplexity.AVal m n)))         (MatchingQueryComplexity.uniformExpectedCost R)",
+      "MatchingQueryComplexity.clearing_upper_bound_exists": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   instLENat.le 1 n →     Exists fun R =>       And (∀ (M : MatchingQueryComplexity.Matching m n), Eq (MatchingQueryComplexity.clearProbOn R M) 1)         (And (∀ (M : MatchingQueryComplexity.Matching m n), Eq (MatchingQueryComplexity.reconstructProbOn R M) 1)           (And             (∀ (M : MatchingQueryComplexity.Matching m n),               Eq (MatchingQueryComplexity.expectedCostOn R M) (ENNReal.ofReal (MatchingQueryComplexity.AVal m n)))             (∀ (M : MatchingQueryComplexity.Matching m n) (u : Real),               Real.instLE.le 0 u →                 And                   (Real.instLE.le                     (MatchingQueryComplexity.exceedProbOn R M (instHAdd.hAdd (MatchingQueryComplexity.AVal m n) u))                     (Real.exp                       (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow u 2))                         (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n)))))                   (Real.instLE.le                     (MatchingQueryComplexity.exceedProbOn R M (instHAdd.hAdd (MatchingQueryComplexity.AVal m n) u))                     (Real.exp                       (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow u 2))                         (instHMul.hMul (instHMul.hMul 2 n.cast)                           (instHAdd.hAdd (MatchingQueryComplexity.AVal m n) u))))))))",
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   instLENat.le 1 n →     And       (∀ (R : MatchingQueryComplexity.RandStrategy m n),         (∀ (M : MatchingQueryComplexity.Matching m n), Eq (MatchingQueryComplexity.clearProbOn R M) 1) →           Exists fun M =>             ENNReal.instLE.le (ENNReal.ofReal (MatchingQueryComplexity.AVal m n))               (MatchingQueryComplexity.expectedCostOn R M))       (Exists fun R =>         And (∀ (M : MatchingQueryComplexity.Matching m n), Eq (MatchingQueryComplexity.clearProbOn R M) 1)           (∀ (M : MatchingQueryComplexity.Matching m n),             Eq (MatchingQueryComplexity.expectedCostOn R M) (ENNReal.ofReal (MatchingQueryComplexity.AVal m n))))",
+      "MatchingQueryComplexity.worst_case_query_cap_window": "∀ (m : MatchingQueryComplexity.Model) (s : Real),   Real.instLT.lt 0 s →     Real.instLT.lt s 1 →       Exists fun C =>         And (Real.instLT.lt 0 C)           (∀ (n : Nat),             instLENat.le 1 n →               And                 (∀ (t : Nat) (R : MatchingQueryComplexity.RandStrategy m n),                   (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n),                       ENNReal.instLE.le (MatchingQueryComplexity.detCost (R.strat ω) M) t.cast) →                     (∀ (M : MatchingQueryComplexity.Matching m n),                         Real.instLE.le s (MatchingQueryComplexity.reconstructProbOn R M)) →                       Real.instLE.le                         (instHSub.hSub (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4)                           (instHMul.hMul C (instHPow.hPow n.cast (3 / 2))))                         t.cast)                 (Exists fun t =>                   Exists fun R =>                     And                       (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n),                         ENNReal.instLE.le (MatchingQueryComplexity.detCost (R.strat ω) M) t.cast)                       (And                         (Real.instLE.le t.cast                           (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4)                             (instHMul.hMul C (instHPow.hPow n.cast (3 / 2)))))                         (And                           (∀ (M : MatchingQueryComplexity.Matching m n),                             Real.instLE.le s (MatchingQueryComplexity.reconstructProbOn R M))                           (∀ (M : MatchingQueryComplexity.Matching m n),                             Real.instLE.le s (MatchingQueryComplexity.clearProbOn R M))))))",
+      "MatchingQueryComplexity.exponential_decay_below_threshold": "∀ (m : MatchingQueryComplexity.Model) (ε : Real),   Real.instLT.lt 0 ε →     Real.instLT.lt ε 1 →       Exists fun α =>         Exists fun N₀ =>           And (Real.instLT.lt 0 α)             (And (instLENat.le 1 N₀)               (∀ (n t : Nat),                 instLENat.le N₀ n →                   Real.instLE.le t.cast                       (instHMul.hMul (instHSub.hSub 1 ε)                         (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4)) →                     ∀ (R : MatchingQueryComplexity.RandStrategy m n),                       (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n),                           ENNReal.instLE.le (MatchingQueryComplexity.detCost (R.strat ω) M) t.cast) →                         Real.instLE.le (MatchingQueryComplexity.uniformReconstructProb R)                           (Real.exp (instHMul.hMul (Real.instNeg.neg α) n.cast))))",
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": "∀ (m : MatchingQueryComplexity.Model) (s : Real),   Real.instLE.le 0 s →     Real.instLE.le s 1 →       ∀ (n : Nat),         instLENat.le 1 n →           And             (∀ (R : MatchingQueryComplexity.RandStrategy m n),               (∀ (M : MatchingQueryComplexity.Matching m n),                   Real.instLE.le s (MatchingQueryComplexity.reconstructProbOn R M)) →                 Exists fun M =>                   And                     (ENNReal.instLE.le (ENNReal.ofReal (instHMul.hMul s (MatchingQueryComplexity.AVal m n)))                       (instHAdd.hAdd (MatchingQueryComplexity.expectedCostOn R M) n.cast))                     (ENNReal.instLE.le                       (ENNReal.ofReal                         (instHMul.hMul s (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4)))                       (instHAdd.hAdd (MatchingQueryComplexity.expectedCostOn R M) n.cast)))             (Exists fun R =>               And                 (∀ (M : MatchingQueryComplexity.Matching m n),                   Real.instLE.le s (MatchingQueryComplexity.reconstructProbOn R M))                 (And                   (∀ (M : MatchingQueryComplexity.Matching m n),                     Eq (MatchingQueryComplexity.expectedCostOn R M)                       (ENNReal.ofReal (instHMul.hMul s (MatchingQueryComplexity.AVal m n))))                   (∀ (M : MatchingQueryComplexity.Matching m n),                     ENNReal.instLE.le (MatchingQueryComplexity.expectedCostOn R M)                       (ENNReal.ofReal                         (instHAdd.hAdd                           (instHMul.hMul s (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4))                           n.cast)))))",
+      "MatchingQueryComplexity.Model.c_real_pos": "∀ (m : MatchingQueryComplexity.Model), Real.instLT.lt 0 m.c.cast",
+      "MatchingQueryComplexity.Model.c_real_le_two": "∀ (m : MatchingQueryComplexity.Model), Real.instLE.le m.c.cast 2",
+      "MatchingQueryComplexity.kVal_pos": "∀ (m : MatchingQueryComplexity.Model) (r : Nat), instLTNat.lt 0 (MatchingQueryComplexity.kVal m r)",
+      "MatchingQueryComplexity.kVal_succ": "∀ (m : MatchingQueryComplexity.Model) (r : Nat),   Eq (MatchingQueryComplexity.kVal m (instHAdd.hAdd r 1)) (instHAdd.hAdd 1 (instHMul.hMul m.c r))",
+      "MatchingQueryComplexity.kVal_knownSides": "∀ {r : Nat}, instLENat.le 1 r → Eq (MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.knownSides r) r",
+      "MatchingQueryComplexity.kVal_unrestricted": "∀ {r : Nat},   instLENat.le 1 r →     Eq (MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.unrestricted r) (instHSub.hSub (instHMul.hMul 2 r) 1)",
+      "MatchingQueryComplexity.AVal_zero": "∀ (m : MatchingQueryComplexity.Model), Eq (MatchingQueryComplexity.AVal m 0) 0",
+      "MatchingQueryComplexity.AVal_succ": "∀ (m : MatchingQueryComplexity.Model) (r : Nat),   Eq (instHSub.hSub (MatchingQueryComplexity.AVal m (instHAdd.hAdd r 1)) (MatchingQueryComplexity.AVal m r))     (instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m (instHAdd.hAdd r 1)).cast 1) 2)",
+      "MatchingQueryComplexity.AVal_sub_pred": "∀ (m : MatchingQueryComplexity.Model) {r : Nat},   instLENat.le 1 r →     Eq (instHSub.hSub (MatchingQueryComplexity.AVal m r) (MatchingQueryComplexity.AVal m (instHSub.hSub r 1)))       (instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m r).cast 1) 2)",
+      "MatchingQueryComplexity.AVal_eq_sum": "∀ (m : MatchingQueryComplexity.Model) (r : Nat),   Eq (MatchingQueryComplexity.AVal m r)     ((Finset.Icc 1 r).sum fun i => instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m i).cast 1) 2)",
+      "MatchingQueryComplexity.AVal_pos": "∀ (m : MatchingQueryComplexity.Model) {n : Nat}, instLENat.le 1 n → Real.instLT.lt 0 (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.AVal_ge_lead": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   Real.instLE.le (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4) (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.AVal_le_lead_add_n": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   Real.instLE.le (MatchingQueryComplexity.AVal m n)     (instHAdd.hAdd (instHDiv.hDiv (instHMul.hMul m.c.cast (instHPow.hPow n.cast 2)) 4) n.cast)",
+      "MatchingQueryComplexity.two_mul_n_mul_AVal_le": "∀ (m : MatchingQueryComplexity.Model) {n : Nat},   instLENat.le 1 n →     Real.instLE.le (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n))       (instHMul.hMul 2 (instHPow.hPow n.cast 3))",
+      "MatchingQueryComplexity.half_kVal_succ_le_n": "∀ (m : MatchingQueryComplexity.Model) {r n : Nat},   instLENat.le 1 r →     instLENat.le r n → Real.instLE.le (instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m r).cast 1) 2) n.cast",
+      "MatchingQueryComplexity.kr_sq_bound": "∀ (m : MatchingQueryComplexity.Model) {r n : Nat},   instLENat.le 1 r →     instLENat.le r n →       Real.instLE.le (instHDiv.hDiv (instHPow.hPow (instHSub.hSub (MatchingQueryComplexity.kVal m r).cast 1) 2) 4)         (instHMul.hMul n.cast (instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m r).cast 1) 2))",
+      "MatchingQueryComplexity.exp_chord_bound": "∀ {l y : Real},   Real.instLE.le 0 l →     Real.instLE.le 0 y →       Real.instLE.le y 1 →         Real.instLE.le (Real.exp (instHMul.hMul l y)) (instHAdd.hAdd 1 (instHMul.hMul (instHSub.hSub (Real.exp l) 1) y))",
+      "MatchingQueryComplexity.neg_log_rate_bound": "∀ {v : Real},   Real.instLT.lt 0 v →     Real.instLE.le v 1 →       Real.instLE.le (instHDiv.hDiv (instHPow.hPow (instHSub.hSub 1 v) 2) 2)         (instHAdd.hAdd (instHSub.hSub (Real.instNeg.neg (Real.log v)) 1) v)",
+      "MatchingQueryComplexity.lower_tail_exponent_bound": "∀ {n m A : Real},   Real.instLT.lt 0 n →     Real.instLT.lt 0 m →       Real.instLT.lt m A →         Real.instLE.le           (Real.exp             (instHSub.hSub               (instHMul.hMul (instHDiv.hDiv m n) (instHSub.hSub (Real.exp (Real.log (instHDiv.hDiv A m))) 1))               (instHMul.hMul (instHDiv.hDiv (Real.log (instHDiv.hDiv A m)) n) A)))           (Real.exp             (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow (instHSub.hSub A m) 2))               (instHMul.hMul (instHMul.hMul 2 n) A)))",
+      "MatchingQueryComplexity.half_exp_add_exp_neg_le": "∀ (x : Real),   Real.instLE.le (instHDiv.hDiv (instHAdd.hAdd (Real.exp x) (Real.exp (Real.instNeg.neg x))) 2)     (Real.exp (instHDiv.hDiv (instHPow.hPow x 2) 2))",
+      "MatchingQueryComplexity.exp_add_exp_neg_mono": "∀ {a b : Real},   Real.instLE.le 0 a →     Real.instLE.le a b →       Real.instLE.le (instHAdd.hAdd (Real.exp a) (Real.exp (Real.instNeg.neg a)))         (instHAdd.hAdd (Real.exp b) (Real.exp (Real.instNeg.neg b)))",
+      "MatchingQueryComplexity.uniform_mgf_bound": "∀ {k : Nat},   instLENat.le 1 k →     ∀ {l : Real},       Real.instLE.le 0 l →         Real.instLE.le           (instHDiv.hDiv             ((Finset.range k).sum fun i =>               Real.exp                 (instHMul.hMul l (instHSub.hSub (instHAdd.hAdd i.cast 1) (instHDiv.hDiv (instHAdd.hAdd k.cast 1) 2))))             k.cast)           (Real.exp (instHDiv.hDiv (instHMul.hMul (instHPow.hPow l 2) (instHPow.hPow (instHSub.hSub k.cast 1) 2)) 8))",
+      "MatchingQueryComplexity.upper_tail_exp_mono": "∀ {n A u : Real},   Real.instLT.lt 0 n →     Real.instLT.lt 0 A →       Real.instLE.le 0 u →         Real.instLE.le           (Real.exp (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow u 2)) (instHMul.hMul (instHMul.hMul 2 n) A)))           (Real.exp             (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow u 2))               (instHMul.hMul (instHMul.hMul 2 n) (instHAdd.hAdd A u))))",
+      "MatchingQueryComplexity.allowedPair_symm": "∀ (m : MatchingQueryComplexity.Model) {n : Nat} (x y : Fin (instHMul.hMul 2 n)),   Eq (MatchingQueryComplexity.allowedPair m x y) (MatchingQueryComplexity.allowedPair m y x)",
+      "MatchingQueryComplexity.allowedPair_self": "∀ (m : MatchingQueryComplexity.Model) {n : Nat} (x : Fin (instHMul.hMul 2 n)),   Eq (MatchingQueryComplexity.allowedPair m x x) Bool.false",
+      "MatchingQueryComplexity.allowedPair_ne": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {x y : Fin (instHMul.hMul 2 n)},   Eq (MatchingQueryComplexity.allowedPair m x y) Bool.true → Ne x y",
+      "MatchingQueryComplexity.allowedPair_trans_mate": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {x y z w : Fin (instHMul.hMul 2 n)},   Eq (MatchingQueryComplexity.allowedPair m x y) Bool.true →     Eq (MatchingQueryComplexity.allowedPair m x z) Bool.true →       Eq (MatchingQueryComplexity.allowedPair m z w) Bool.true →         Ne y w → Eq (MatchingQueryComplexity.allowedPair m y w) Bool.true",
+      "MatchingQueryComplexity.Matching.ne_mate": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x : Fin (instHMul.hMul 2 n)), Ne x (M.val x)",
+      "MatchingQueryComplexity.edgeAnswer_symm": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x y : Fin (instHMul.hMul 2 n)),   Eq (MatchingQueryComplexity.edgeAnswer M x y) (MatchingQueryComplexity.edgeAnswer M y x)",
+      "MatchingQueryComplexity.Matching.nonempty": "∀ (m : MatchingQueryComplexity.Model) (n : Nat), Nonempty (MatchingQueryComplexity.Matching m n)",
+      "MatchingQueryComplexity.Matching.card_pos": "∀ (m : MatchingQueryComplexity.Model) (n : Nat), instLTNat.lt 0 (Fintype.card (MatchingQueryComplexity.Matching m n))",
+      "MatchingQueryComplexity.mkEdge_symm": "∀ {n : Nat} (x y : Fin (instHMul.hMul 2 n)),   Eq (MatchingQueryComplexity.mkEdge x y) (MatchingQueryComplexity.mkEdge y x)",
+      "MatchingQueryComplexity.mkEdge_idem": "∀ {n : Nat} (x y : Fin (instHMul.hMul 2 n)),   Eq (MatchingQueryComplexity.mkEdge (MatchingQueryComplexity.mkEdge x y).fst (MatchingQueryComplexity.mkEdge x y).snd)     (MatchingQueryComplexity.mkEdge x y)",
+      "MatchingQueryComplexity.mkEdge_eq_iff": "∀ {n : Nat} {x y u v : Fin (instHMul.hMul 2 n)},   Iff (Eq (MatchingQueryComplexity.mkEdge x y) (MatchingQueryComplexity.mkEdge u v))     (Or (And (Eq x u) (Eq y v)) (And (Eq x v) (Eq y u)))",
+      "MatchingQueryComplexity.mkEdge_mate_iff": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x y : Fin (instHMul.hMul 2 n)),   Iff (Eq (M.val (MatchingQueryComplexity.mkEdge x y).fst) (MatchingQueryComplexity.mkEdge x y).snd) (Eq (M.val x) y)",
+      "MatchingQueryComplexity.mkEdge_allowed": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {x y : Fin (instHMul.hMul 2 n)},   Eq     (MatchingQueryComplexity.allowedPair m (MatchingQueryComplexity.mkEdge x y).fst       (MatchingQueryComplexity.mkEdge x y).snd)     (MatchingQueryComplexity.allowedPair m x y)",
+      "MatchingQueryComplexity.ResState.wf_init": "∀ (m : MatchingQueryComplexity.Model) (n : Nat), (MatchingQueryComplexity.ResState.init m n).WF",
+      "MatchingQueryComplexity.ResState.WF.step": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF → ∀ (x y : Fin (instHMul.hMul 2 n)) (ans : Bool), (st.step x y ans).WF",
+      "MatchingQueryComplexity.ResState.WF.mate_mem_active": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {M : MatchingQueryComplexity.Matching m n},       st.consistent M →         ∀ {v : Fin (instHMul.hMul 2 n)},           SetLike.instMembership.mem st.active v → SetLike.instMembership.mem st.active (M.val v)",
+      "MatchingQueryComplexity.ResState.WF.inactive_mate_eq": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {M₁ M₂ : MatchingQueryComplexity.Matching m n},       st.consistent M₁ →         st.consistent M₂ →           ∀ {v : Fin (instHMul.hMul 2 n)}, Not (SetLike.instMembership.mem st.active v) → Eq (M₁.val v) (M₂.val v)",
+      "MatchingQueryComplexity.ResState.WF.redundant_answer_const": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {x y : Fin (instHMul.hMul 2 n)},       Eq (st.isFresh x y) Bool.false →         ∀ {M₁ M₂ : MatchingQueryComplexity.Matching m n},           st.consistent M₁ →             st.consistent M₂ →               Eq (MatchingQueryComplexity.edgeAnswer M₁ x y) (MatchingQueryComplexity.edgeAnswer M₂ x y)",
+      "MatchingQueryComplexity.ResState.WF.consistent_step_iff": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {x y : Fin (instHMul.hMul 2 n)} {ans : Bool} {M : MatchingQueryComplexity.Matching m n},       And (st.consistent M) (Eq (MatchingQueryComplexity.edgeAnswer M x y) ans) → (st.step x y ans).consistent M",
+      "MatchingQueryComplexity.ResState.WF.consistent_of_step": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {x y : Fin (instHMul.hMul 2 n)} {ans : Bool},       Eq (st.isFresh x y) Bool.true →         ∀ {M : MatchingQueryComplexity.Matching m n},           (st.step x y ans).consistent M → And (st.consistent M) (Eq (MatchingQueryComplexity.edgeAnswer M x y) ans)",
+      "MatchingQueryComplexity.ResState.WF.active_mates_card": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF →     ∀ {M : MatchingQueryComplexity.Matching m n},       st.consistent M →         ∀ {x : Fin (instHMul.hMul 2 n)},           SetLike.instMembership.mem st.active x →             Eq (Finset.filter (fun z => Eq (MatchingQueryComplexity.allowedPair m x z) Bool.true) st.active).card               (MatchingQueryComplexity.kVal m (instHDiv.hDiv st.active.card 2))",
+      "MatchingQueryComplexity.switch_inequality": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n),   st.WF →     ∀ (x y : Fin (instHMul.hMul 2 n)),       Eq (st.isFresh x y) Bool.true →         Real.instLE.le           (instHMul.hMul (MatchingQueryComplexity.resHits st x y).card.cast             (instHSub.hSub (MatchingQueryComplexity.kVal m (instHDiv.hDiv st.active.card 2)).cast               (MatchingQueryComplexity.missingSum st x y).cast))           st.feasible.card.cast",
+      "MatchingQueryComplexity.potential_init": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   Eq (MatchingQueryComplexity.potential (MatchingQueryComplexity.ResState.init m n)) (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.potential_empty": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} {st : MatchingQueryComplexity.ResState m n},   st.WF → Eq st.active Finset.instEmptyCollection.emptyCollection → Eq (MatchingQueryComplexity.potential st) 0",
+      "MatchingQueryComplexity.stepDrop_nonneg": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n)   (x y : Fin (instHMul.hMul 2 n)) (ans : Bool), Real.instLE.le 0 (MatchingQueryComplexity.stepDrop st x y ans)",
+      "MatchingQueryComplexity.stepDrop_redundant": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n)   (x y : Fin (instHMul.hMul 2 n)) (ans : Bool),   Eq (st.isFresh x y) Bool.false → Eq (MatchingQueryComplexity.stepDrop st x y ans) 0",
+      "MatchingQueryComplexity.potential_diff_miss": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n)   (x y : Fin (instHMul.hMul 2 n)),   Eq (st.isFresh x y) Bool.true →     Eq       (instHSub.hSub (MatchingQueryComplexity.potential st)         (MatchingQueryComplexity.potential (st.step x y Bool.false)))       (1 / 2)",
+      "MatchingQueryComplexity.potential_diff_hit": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n),   st.WF →     ∀ (x y : Fin (instHMul.hMul 2 n)),       Eq (st.isFresh x y) Bool.true →         Eq           (instHSub.hSub (MatchingQueryComplexity.potential st)             (MatchingQueryComplexity.potential (st.step x y Bool.true)))           (instHDiv.hDiv             (instHSub.hSub (instHAdd.hAdd (MatchingQueryComplexity.kVal m (instHDiv.hDiv st.active.card 2)).cast 1)               (MatchingQueryComplexity.missingSum st x y).cast)             2)",
+      "MatchingQueryComplexity.stepDrop_le_n": "∀ {m : MatchingQueryComplexity.Model} {n : Nat},   instLENat.le 1 n →     ∀ (st : MatchingQueryComplexity.ResState m n),       st.WF →         ∀ (x y : Fin (instHMul.hMul 2 n)) (ans : Bool),           Real.instLE.le (MatchingQueryComplexity.stepDrop st x y ans) n.cast",
+      "MatchingQueryComplexity.sum_stepDrop_le_card": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (st : MatchingQueryComplexity.ResState m n),   st.WF →     ∀ (x y : Fin (instHMul.hMul 2 n)),       Real.instLE.le         (st.feasible.sum fun M => MatchingQueryComplexity.stepDrop st x y (MatchingQueryComplexity.edgeAnswer M x y))         st.feasible.card.cast",
+      "MatchingQueryComplexity.sum_exp_stepDrop_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat},   instLENat.le 1 n →     ∀ (st : MatchingQueryComplexity.ResState m n),       st.WF →         ∀ {l : Real},           Real.instLE.le 0 l →             ∀ (x y : Fin (instHMul.hMul 2 n)),               Real.instLE.le                 (st.feasible.sum fun M =>                   Real.exp                     (instHDiv.hDiv                       (instHMul.hMul l                         (MatchingQueryComplexity.stepDrop st x y (MatchingQueryComplexity.edgeAnswer M x y)))                       n.cast))                 (instHMul.hMul st.feasible.card.cast (Real.exp (instHDiv.hDiv (instHSub.hSub (Real.exp l) 1) n.cast)))",
+      "MatchingQueryComplexity.detRun_halted_mono": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     ∀ (k' : Nat),       instLENat.le k k' → Eq (MatchingQueryComplexity.detRun S M k') (MatchingQueryComplexity.RunState.halted s h out)",
+      "MatchingQueryComplexity.detRun_running_inv": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     And (Eq h.length k) (Exists fun x => Exists fun y => Eq (S h) (MatchingQueryComplexity.Action.query x y))",
+      "MatchingQueryComplexity.detRun_halted_inv": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     And (instLENat.le s k)       (And (Eq h.length s)         (And (Eq (S h) (MatchingQueryComplexity.Action.halt out))           (Eq (MatchingQueryComplexity.detRun S M s) (MatchingQueryComplexity.RunState.halted s h out))))",
+      "MatchingQueryComplexity.detRun_running_of_lt": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     ∀ {j : Nat},       instLENat.le j k →         Exists fun h' => Eq (MatchingQueryComplexity.detRun S M j) (MatchingQueryComplexity.RunState.running h')",
+      "MatchingQueryComplexity.detQueryAt_isSome_iff_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (j : Nat),   Iff (Eq (MatchingQueryComplexity.detQueryAt S M j).isSome Bool.true)     (Exists fun h => Eq (MatchingQueryComplexity.detRun S M j) (MatchingQueryComplexity.RunState.running h))",
+      "MatchingQueryComplexity.detQueryAt_none_of_halted": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     ∀ {j : Nat}, instLENat.le s j → Eq (MatchingQueryComplexity.detQueryAt S M j) Option.none",
+      "MatchingQueryComplexity.detRun_running_of_lt_halted": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     ∀ {j : Nat},       instLTNat.lt j s →         Exists fun h' => Eq (MatchingQueryComplexity.detRun S M j) (MatchingQueryComplexity.RunState.running h')",
+      "MatchingQueryComplexity.detCost_eq_of_halted": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     Eq (MatchingQueryComplexity.detCost S M) s.cast",
+      "MatchingQueryComplexity.detCost_ge_of_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     ENNReal.instLE.le (instHAdd.hAdd k 1).cast (MatchingQueryComplexity.detCost S M)",
+      "MatchingQueryComplexity.detRun_halted_of_detCost_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {t : Nat},   ENNReal.instLE.le (MatchingQueryComplexity.detCost S M) t.cast →     Exists fun s =>       Exists fun h =>         Exists fun out => Eq (MatchingQueryComplexity.detRun S M t) (MatchingQueryComplexity.RunState.halted s h out)",
+      "MatchingQueryComplexity.replayAux_wf": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (pref rem : List Bool)   (st : MatchingQueryComplexity.ResState m n) (acc : Real),   st.WF → (MatchingQueryComplexity.replayAux S pref rem st acc).fst.WF",
+      "MatchingQueryComplexity.replayState_wf": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (h : List Bool),   (MatchingQueryComplexity.replayState S h).WF",
+      "MatchingQueryComplexity.replayAux_telescoping": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (pref rem : List Bool)   (st : MatchingQueryComplexity.ResState m n) (acc : Real),   Real.instLE.le     (instHAdd.hAdd       (instHSub.hSub (MatchingQueryComplexity.potential st)         (MatchingQueryComplexity.potential (MatchingQueryComplexity.replayAux S pref rem st acc).fst))       acc)     (MatchingQueryComplexity.replayAux S pref rem st acc).snd",
+      "MatchingQueryComplexity.replayDrop_ge_potential_diff": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (h : List Bool),   Real.instLE.le     (instHSub.hSub (MatchingQueryComplexity.AVal m n)       (MatchingQueryComplexity.potential (MatchingQueryComplexity.replayState S h)))     (MatchingQueryComplexity.replayDrop S h)",
+      "MatchingQueryComplexity.replayAux_append_one": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (pref h : List Bool)   (b : Bool) (st : MatchingQueryComplexity.ResState m n) (acc : Real),   (∀ (p : List Bool),       instLTNat.lt p.length h.length →         Exists fun x =>           Exists fun y => Eq (S (instHAppendOfAppend.hAppend pref p)) (MatchingQueryComplexity.Action.query x y)) →     Eq (MatchingQueryComplexity.replayAux S pref (instHAppendOfAppend.hAppend h (List.cons b List.nil)) st acc)       (have res := MatchingQueryComplexity.replayAux S pref h st acc;       MatchingQueryComplexity.replayAux.match_1 (fun x => Prod (MatchingQueryComplexity.ResState m n) Real)         (S (instHAppendOfAppend.hAppend pref h)) (fun out => res) fun x y =>         { fst := res.fst.step x y b, snd := instHAdd.hAdd res.snd (MatchingQueryComplexity.stepDrop res.fst x y b) })",
+      "MatchingQueryComplexity.detRun_prefix_queries": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     ∀ (p : List Bool),       instLTNat.lt p.length h.length →         (Exists fun suf => Eq h (instHAppendOfAppend.hAppend p suf)) →           Exists fun x => Exists fun y => Eq (S p) (MatchingQueryComplexity.Action.query x y)",
+      "MatchingQueryComplexity.replayAux_append_of_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     ∀ (b : Bool),       Eq         (MatchingQueryComplexity.replayAux S List.nil (instHAppendOfAppend.hAppend h (List.cons b List.nil))           (MatchingQueryComplexity.ResState.init m n) 0)         (have res := MatchingQueryComplexity.replayAux S List.nil h (MatchingQueryComplexity.ResState.init m n) 0;         MatchingQueryComplexity.replayAux.match_1 (fun x => Prod (MatchingQueryComplexity.ResState m n) Real) (S h)           (fun out => res) fun x y =>           { fst := res.fst.step x y b, snd := instHAdd.hAdd res.snd (MatchingQueryComplexity.stepDrop res.fst x y b) })",
+      "MatchingQueryComplexity.replayState_append_of_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool} {x y : Fin (instHMul.hMul 2 n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     Eq (S h) (MatchingQueryComplexity.Action.query x y) →       ∀ (b : Bool),         Eq (MatchingQueryComplexity.replayState S (instHAppendOfAppend.hAppend h (List.cons b List.nil)))           ((MatchingQueryComplexity.replayState S h).step x y b)",
+      "MatchingQueryComplexity.replayDrop_append_of_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool} {x y : Fin (instHMul.hMul 2 n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     Eq (S h) (MatchingQueryComplexity.Action.query x y) →       ∀ (b : Bool),         Eq (MatchingQueryComplexity.replayDrop S (instHAppendOfAppend.hAppend h (List.cons b List.nil)))           (instHAdd.hAdd (MatchingQueryComplexity.replayDrop S h)             (MatchingQueryComplexity.stepDrop (MatchingQueryComplexity.replayState S h) x y b))",
+      "MatchingQueryComplexity.running_fiber_eq_feasible": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (k : Nat) (h : List Bool)   (M₀ : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.detRun S M₀ k) (MatchingQueryComplexity.RunState.running h) →     ∀ (M : MatchingQueryComplexity.Matching m n),       Iff (Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h))         ((MatchingQueryComplexity.replayState S h).consistent M)",
+      "MatchingQueryComplexity.detStepDrop_nonneg": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (j : Nat), Real.instLE.le 0 (MatchingQueryComplexity.detStepDrop S M j)",
+      "MatchingQueryComplexity.detDropSum_zero": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n), Eq (MatchingQueryComplexity.detDropSum S M 0) 0",
+      "MatchingQueryComplexity.detDropSum_succ": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (k : Nat),   Eq (MatchingQueryComplexity.detDropSum S M (instHAdd.hAdd k 1))     (instHAdd.hAdd (MatchingQueryComplexity.detDropSum S M k) (MatchingQueryComplexity.detStepDrop S M k))",
+      "MatchingQueryComplexity.detDropSum_eq_sum": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (k : Nat),   Eq (MatchingQueryComplexity.detDropSum S M k)     ((Finset.range k).sum fun j => MatchingQueryComplexity.detStepDrop S M j)",
+      "MatchingQueryComplexity.detStateAt_consistent": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (k : Nat), (MatchingQueryComplexity.detStateAt S M k).consistent M",
+      "MatchingQueryComplexity.detStateAt_active_antitone": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {j k : Nat},   instLENat.le j k →     Finset.instPartialOrder.le (MatchingQueryComplexity.detStateAt S M k).active       (MatchingQueryComplexity.detStateAt S M j).active",
+      "MatchingQueryComplexity.detStateAt_not_active_after_hit": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {j : Nat} {q : Prod (Fin (instHMul.hMul 2 n)) (Fin (instHMul.hMul 2 n))}   {x : Fin (instHMul.hMul 2 n)},   Eq (MatchingQueryComplexity.detQueryAt S M j) (Option.some q) →     Or (And (Eq q.fst x) (Eq q.snd (M.val x))) (And (Eq q.fst (M.val x)) (Eq q.snd x)) →       Not (SetLike.instMembership.mem (MatchingQueryComplexity.detStateAt S M (instHAdd.hAdd j 1)).active x)",
+      "MatchingQueryComplexity.detDropSum_ge_AVal_of_cleared_by": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {K : Nat},   (∀ (x : Fin (instHMul.hMul 2 n)),       Exists fun j =>         And (instLTNat.lt j K)           (Exists fun q =>             And (Eq (MatchingQueryComplexity.detQueryAt S M j) (Option.some q))               (Or (And (Eq q.fst x) (Eq q.snd (M.val x))) (And (Eq q.fst (M.val x)) (Eq q.snd x))))) →     Real.instLE.le (MatchingQueryComplexity.AVal m n) (MatchingQueryComplexity.detDropSum S M K)",
+      "MatchingQueryComplexity.sum_detStepDrop_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (j : Nat),   Real.instLE.le (Finset.univ.sum fun M => MatchingQueryComplexity.detStepDrop S M j)     (Finset.univ.sum fun M => ite (Eq (MatchingQueryComplexity.detQueryAt S M j).isSome Bool.true) 1 0)",
+      "MatchingQueryComplexity.det_clearing_expected_cost_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n),   ENNReal.instLE.le     (Finset.univ.sum fun M =>       ite (MatchingQueryComplexity.detCleared S M) (ENNReal.ofReal (MatchingQueryComplexity.AVal m n)) 0)     (Finset.univ.sum fun M => MatchingQueryComplexity.detCost S M)",
+      "MatchingQueryComplexity.det_mgf_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat},   instLENat.le 1 n →     ∀ (S : MatchingQueryComplexity.DetStrategy m n) {l : Real},       Real.instLE.le 0 l →         ∀ (k : Nat),           Real.instLE.le             (Finset.univ.sum fun M =>               Real.exp (instHDiv.hDiv (instHMul.hMul l (MatchingQueryComplexity.detDropSum S M k)) n.cast))             (instHMul.hMul (Fintype.card (MatchingQueryComplexity.Matching m n)).cast               (Real.exp (instHDiv.hDiv (instHMul.hMul k.cast (instHSub.hSub (Real.exp l) 1)) n.cast)))",
+      "MatchingQueryComplexity.det_clearing_lower_tail": "∀ {m : MatchingQueryComplexity.Model} {n t : Nat},   instLENat.le 1 n →     ∀ (S : MatchingQueryComplexity.DetStrategy m n),       (∀ (M : MatchingQueryComplexity.Matching m n), ENNReal.instLE.le (MatchingQueryComplexity.detCost S M) t.cast) →         Real.instLT.lt t.cast (MatchingQueryComplexity.AVal m n) →           Real.instLE.le (Finset.univ.sum fun M => ite (MatchingQueryComplexity.detCleared S M) 1 0)             (instHMul.hMul (Fintype.card (MatchingQueryComplexity.Matching m n)).cast               (Real.exp                 (instHDiv.hDiv                   (Real.instNeg.neg (instHPow.hPow (instHSub.hSub (MatchingQueryComplexity.AVal m n) t.cast) 2))                   (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n)))))",
+      "MatchingQueryComplexity.matchingPairs_length": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.matchingPairs M).length n",
+      "MatchingQueryComplexity.matchingPairs_mem_mate": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   {q : Prod (Fin (instHMul.hMul 2 n)) (Fin (instHMul.hMul 2 n))},   List.instMembership.mem (MatchingQueryComplexity.matchingPairs M) q → Eq (M.val q.fst) q.snd",
+      "MatchingQueryComplexity.matchingPairs_covers": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (x : Fin (instHMul.hMul 2 n)),   Or (List.instMembership.mem (MatchingQueryComplexity.matchingPairs M) { fst := x, snd := M.val x })     (List.instMembership.mem (MatchingQueryComplexity.matchingPairs M) { fst := M.val x, snd := x })",
+      "MatchingQueryComplexity.findHalt_eq_none_of_running": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     Eq (MatchingQueryComplexity.findHalt S List.nil h) Option.none",
+      "MatchingQueryComplexity.findHalt_append_of_halted": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     ∀ (suf : List Bool),       Eq (MatchingQueryComplexity.findHalt S List.nil (instHAppendOfAppend.hAppend h suf))         (Option.some { fst := out, snd := suf })",
+      "MatchingQueryComplexity.detRun_appendVerify_prefix": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k : Nat} {h : List Bool},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.running h) →     Eq (MatchingQueryComplexity.detRun (MatchingQueryComplexity.appendVerify S) M k)       (MatchingQueryComplexity.RunState.running h)",
+      "MatchingQueryComplexity.appendVerify_after_halt": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     And       (ENNReal.instLE.le (MatchingQueryComplexity.detCost (MatchingQueryComplexity.appendVerify S) M)         (instHAdd.hAdd (MatchingQueryComplexity.detCost S M) n.cast))       (Eq out (Option.some M) → MatchingQueryComplexity.detCleared (MatchingQueryComplexity.appendVerify S) M)",
+      "MatchingQueryComplexity.appendVerify_cost_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n),   ENNReal.instLE.le (MatchingQueryComplexity.detCost (MatchingQueryComplexity.appendVerify S) M)     (instHAdd.hAdd (MatchingQueryComplexity.detCost S M) n.cast)",
+      "MatchingQueryComplexity.detCleared_appendVerify_of_reconstructs": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n)   (M : MatchingQueryComplexity.Matching m n),   MatchingQueryComplexity.detReconstructs S M →     MatchingQueryComplexity.detCleared (MatchingQueryComplexity.appendVerify S) M",
+      "MatchingQueryComplexity.det_reconstruction_expected_cost_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n),   ENNReal.instLE.le     (Finset.univ.sum fun M =>       ite (MatchingQueryComplexity.detReconstructs S M) (ENNReal.ofReal (MatchingQueryComplexity.AVal m n)) 0)     (instHAdd.hAdd (Finset.univ.sum fun M => MatchingQueryComplexity.detCost S M)       (instHMul.hMul (Fintype.card (MatchingQueryComplexity.Matching m n)).cast n.cast))",
+      "MatchingQueryComplexity.det_reconstruction_lower_tail": "∀ {m : MatchingQueryComplexity.Model} {n t : Nat},   instLENat.le 1 n →     ∀ (S : MatchingQueryComplexity.DetStrategy m n),       (∀ (M : MatchingQueryComplexity.Matching m n), ENNReal.instLE.le (MatchingQueryComplexity.detCost S M) t.cast) →         Real.instLT.lt (instHAdd.hAdd t.cast n.cast) (MatchingQueryComplexity.AVal m n) →           Real.instLE.le (Finset.univ.sum fun M => ite (MatchingQueryComplexity.detReconstructs S M) 1 0)             (instHMul.hMul (Fintype.card (MatchingQueryComplexity.Matching m n)).cast               (Real.exp                 (instHDiv.hDiv                   (Real.instNeg.neg                     (instHPow.hPow (instHSub.hSub (instHSub.hSub (MatchingQueryComplexity.AVal m n) t.cast) n.cast) 2))                   (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n)))))",
+      "MatchingQueryComplexity.measurableSet_detRun_eq": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (k : Nat) (st : MatchingQueryComplexity.RunState m n),   MeasurableSet (Set.ofPred fun ω => Eq (MatchingQueryComplexity.detRun (R.strat ω) M k) st)",
+      "MatchingQueryComplexity.measurableSet_detQueryAt_eq": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (j : Nat) (q : Prod (Fin (instHMul.hMul 2 n)) (Fin (instHMul.hMul 2 n))),   MeasurableSet (Set.ofPred fun ω => Eq (MatchingQueryComplexity.detQueryAt (R.strat ω) M j) (Option.some q))",
+      "MatchingQueryComplexity.measurableSet_detQueryAt_isSome": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n) (j : Nat),   MeasurableSet (Set.ofPred fun ω => Eq (MatchingQueryComplexity.detQueryAt (R.strat ω) M j).isSome Bool.true)",
+      "MatchingQueryComplexity.measurable_detCost": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n), Measurable fun ω => MatchingQueryComplexity.detCost (R.strat ω) M",
+      "MatchingQueryComplexity.measurableSet_detReconstructs": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n),   MeasurableSet (Set.ofPred fun ω => MatchingQueryComplexity.detReconstructs (R.strat ω) M)",
+      "MatchingQueryComplexity.measurableSet_detCleared": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (R : MatchingQueryComplexity.RandStrategy m n)   (M : MatchingQueryComplexity.Matching m n),   MeasurableSet (Set.ofPred fun ω => MatchingQueryComplexity.detCleared (R.strat ω) M)",
+      "MatchingQueryComplexity.discreteMeasure_apply": "∀ {α : Type u_1} [inst : Fintype α] (w : α → ENNReal) (s : Set α),   Eq (MeasureTheory.Measure.instFunLike.coe (MatchingQueryComplexity.discreteMeasure w) s)     (Finset.univ.sum fun a => ite (Set.instMembership.mem s a) (w a) 0)",
+      "MatchingQueryComplexity.discreteMeasure_isProbability": "∀ {α : Type u_1} [inst : Fintype α] (w : α → ENNReal),   Eq (Finset.univ.sum fun a => w a) 1 → MeasureTheory.IsProbabilityMeasure (MatchingQueryComplexity.discreteMeasure w)",
+      "MatchingQueryComplexity.lintegral_discreteMeasure": "∀ {α : Type u_1} [inst : Fintype α] (w f : α → ENNReal),   Eq (MeasureTheory.lintegral (MatchingQueryComplexity.discreteMeasure w) fun a => f a)     (Finset.univ.sum fun a => instHMul.hMul (w a) (f a))",
+      "MatchingQueryComplexity.sum_perm_symm_apply": "∀ {k : Nat} (idx : Fin k) (f : Fin k → Real),   Eq     (instHDiv.hDiv (Finset.univ.sum fun σ => f (EquivLike.toFunLike.coe (Equiv.symm σ) idx))       (Fintype.card (Equiv.Perm (Fin k))).cast)     (instHDiv.hDiv (Finset.univ.sum fun i => f i) k.cast)",
+      "MatchingQueryComplexity.sum_fin_succ_eq": "∀ (k : Nat),   Eq (Finset.univ.sum fun i => instHAdd.hAdd i.val.cast 1)     (instHDiv.hDiv (instHMul.hMul k.cast (instHAdd.hAdd k.cast 1)) 2)",
+      "MatchingQueryComplexity.greedyMeasure_isProbability": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   MeasureTheory.IsProbabilityMeasure (MatchingQueryComplexity.greedyMeasure m n)",
+      "MatchingQueryComplexity.activeOf_inv": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Nat),   instLENat.le s n →     And (Eq (MatchingQueryComplexity.activeOf M s).card (instHMul.hMul 2 (instHSub.hSub n s)))       (∀ (v : Fin (instHMul.hMul 2 n)),         SetLike.instMembership.mem (MatchingQueryComplexity.activeOf M s) v →           SetLike.instMembership.mem (MatchingQueryComplexity.activeOf M s) (M.val v))",
+      "MatchingQueryComplexity.activeOf_nonempty": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Fin n),   (MatchingQueryComplexity.activeOf M s.val).Nonempty",
+      "MatchingQueryComplexity.active_mates_card_of_inv": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   {act : Finset (Fin (instHMul.hMul 2 n))} {r : Nat},   instLENat.le 1 r →     Eq act.card (instHMul.hMul 2 r) →       (∀ (v : Fin (instHMul.hMul 2 n)), SetLike.instMembership.mem act v → SetLike.instMembership.mem act (M.val v)) →         ∀ {x : Fin (instHMul.hMul 2 n)},           SetLike.instMembership.mem act x →             Eq (Finset.filter (fun z => Eq (MatchingQueryComplexity.allowedPair m x z) Bool.true) act).card               (MatchingQueryComplexity.kVal m r)",
+      "MatchingQueryComplexity.matesOf_length": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Fin n),   Eq (MatchingQueryComplexity.matesOf M s).length (MatchingQueryComplexity.kVal m (instHSub.hSub n s.val))",
+      "MatchingQueryComplexity.mate_mem_matesOf": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Fin n),   List.instMembership.mem (MatchingQueryComplexity.matesOf M s) (M.val (MatchingQueryComplexity.pivotOf M s))",
+      "MatchingQueryComplexity.matesOf_getElem_mateIdx": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Fin n),   Eq     (List.instGetElemNatLtLength.getElem (MatchingQueryComplexity.matesOf M s) (MatchingQueryComplexity.mateIdx M s).val       ⋯)     (M.val (MatchingQueryComplexity.pivotOf M s))",
+      "MatchingQueryComplexity.matesOf_nodup": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Fin n),   (MatchingQueryComplexity.matesOf M s).Nodup",
+      "MatchingQueryComplexity.hitPos_lt": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n) (s : Fin n),   instLTNat.lt (MatchingQueryComplexity.hitPos M ω s) (MatchingQueryComplexity.kVal m (instHSub.hSub n s.val))",
+      "MatchingQueryComplexity.greedyReplay_append": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (ω : MatchingQueryComplexity.GreedyCoin m n) (h₁ h₂ : List Bool)   (gs : MatchingQueryComplexity.GreedyState m n),   Eq (MatchingQueryComplexity.greedyReplay ω (instHAppendOfAppend.hAppend h₁ h₂) gs)     (MatchingQueryComplexity.greedyReplay ω h₂ (MatchingQueryComplexity.greedyReplay ω h₁ gs))",
+      "MatchingQueryComplexity.cumPairs_inv": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n) (s : Nat),   instLENat.le s n →     And       (∀ (p : Prod (Fin (instHMul.hMul 2 n)) (Fin (instHMul.hMul 2 n))),         List.instMembership.mem (MatchingQueryComplexity.cumPairs M s) p → Eq (M.val p.fst) p.snd)       (∀ (v : Fin (instHMul.hMul 2 n)),         Not (SetLike.instMembership.mem (MatchingQueryComplexity.activeOf M s) v) →           Exists fun p =>             And (List.instMembership.mem (MatchingQueryComplexity.cumPairs M s) p) (Or (Eq p.fst v) (Eq p.snd v)))",
+      "MatchingQueryComplexity.buildMatching_cumPairs_n": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.buildMatching (MatchingQueryComplexity.cumPairs M n)) (Option.some M)",
+      "MatchingQueryComplexity.greedyDet_trace": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n),   And     (Eq       (MatchingQueryComplexity.detRun (MatchingQueryComplexity.greedyDet ω) M         (MatchingQueryComplexity.cumQueries M ω n))       (MatchingQueryComplexity.RunState.halted (MatchingQueryComplexity.cumQueries M ω n)         (MatchingQueryComplexity.cumHist M ω n) (Option.some M)))     (∀ (s : Fin n),       Eq         (MatchingQueryComplexity.detQueryAt (MatchingQueryComplexity.greedyDet ω) M           (instHAdd.hAdd (MatchingQueryComplexity.cumQueries M ω s.val) (MatchingQueryComplexity.hitPos M ω s)))         (Option.some           { fst := MatchingQueryComplexity.pivotOf M s, snd := M.val (MatchingQueryComplexity.pivotOf M s) }))",
+      "MatchingQueryComplexity.greedyDet_cost_eq": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n),   Eq (MatchingQueryComplexity.detCost (MatchingQueryComplexity.greedyDet ω) M)     (MatchingQueryComplexity.cumQueries M ω n).cast",
+      "MatchingQueryComplexity.greedyDet_reconstructs": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n),   MatchingQueryComplexity.detReconstructs (MatchingQueryComplexity.greedyDet ω) M",
+      "MatchingQueryComplexity.greedyDet_cleared": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n),   MatchingQueryComplexity.detCleared (MatchingQueryComplexity.greedyDet ω) M",
+      "MatchingQueryComplexity.cumQueries_eq_sum_fin": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n)   (ω : MatchingQueryComplexity.GreedyCoin m n),   Eq (MatchingQueryComplexity.cumQueries M ω n).cast     (Finset.univ.sum fun s => instHAdd.hAdd (MatchingQueryComplexity.hitPos M ω s).cast 1)",
+      "MatchingQueryComplexity.sum_stage_means_eq_AVal": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   Eq     (Finset.univ.sum fun s =>       instHDiv.hDiv (instHAdd.hAdd (MatchingQueryComplexity.kVal m (instHSub.hSub n s.val)).cast 1) 2)     (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.greedy_coord_avg": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (s : Fin n)   (g : Equiv.Perm (Fin (MatchingQueryComplexity.kVal m (instHSub.hSub n s.val))) → Real),   Eq (instHDiv.hDiv (Finset.univ.sum fun ω => g (ω s)) (Fintype.card (MatchingQueryComplexity.GreedyCoin m n)).cast)     (instHDiv.hDiv (Finset.univ.sum fun σ => g σ)       (Fintype.card (Equiv.Perm (Fin (MatchingQueryComplexity.kVal m (instHSub.hSub n s.val))))).cast)",
+      "MatchingQueryComplexity.greedy_avg_cost_eq_AVal": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (M : MatchingQueryComplexity.Matching m n),   Eq     (instHDiv.hDiv (Finset.univ.sum fun ω => (MatchingQueryComplexity.cumQueries M ω n).cast)       (Fintype.card (MatchingQueryComplexity.GreedyCoin m n)).cast)     (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.greedy_mgf_bound": "∀ {m : MatchingQueryComplexity.Model} {n : Nat},   instLENat.le 1 n →     ∀ (M : MatchingQueryComplexity.Matching m n) {l : Real},       Real.instLE.le 0 l →         Real.instLE.le           (instHDiv.hDiv             (Finset.univ.sum fun ω =>               Real.exp                 (instHMul.hMul l                   (instHSub.hSub (MatchingQueryComplexity.cumQueries M ω n).cast (MatchingQueryComplexity.AVal m n))))             (Fintype.card (MatchingQueryComplexity.GreedyCoin m n)).cast)           (Real.exp             (instHDiv.hDiv (instHMul.hMul (instHMul.hMul (instHPow.hPow l 2) n.cast) (MatchingQueryComplexity.AVal m n))               2))",
+      "MatchingQueryComplexity.greedyStrategy_clearProbOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.clearProbOn (MatchingQueryComplexity.greedyStrategy m n) M) 1",
+      "MatchingQueryComplexity.greedyStrategy_reconstructProbOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.greedyStrategy m n) M) 1",
+      "MatchingQueryComplexity.greedyStrategy_expectedCostOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.expectedCostOn (MatchingQueryComplexity.greedyStrategy m n) M)     (ENNReal.ofReal (MatchingQueryComplexity.AVal m n))",
+      "MatchingQueryComplexity.greedyStrategy_exceedProbOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat),   instLENat.le 1 n →     ∀ (M : MatchingQueryComplexity.Matching m n) {u : Real},       Real.instLE.le 0 u →         Real.instLE.le           (MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.greedyStrategy m n) M             (instHAdd.hAdd (MatchingQueryComplexity.AVal m n) u))           (Real.exp             (instHDiv.hDiv (Real.instNeg.neg (instHPow.hPow u 2))               (instHMul.hMul (instHMul.hMul 2 n.cast) (MatchingQueryComplexity.AVal m n))))",
+      "MatchingQueryComplexity.truncateDet_cost_le": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (t : Nat)   (M : MatchingQueryComplexity.Matching m n),   ENNReal.instLE.le (MatchingQueryComplexity.detCost (MatchingQueryComplexity.truncateDet S t) M) t.cast",
+      "MatchingQueryComplexity.truncateDet_agrees_of_halted": "∀ {m : MatchingQueryComplexity.Model} {n : Nat} (S : MatchingQueryComplexity.DetStrategy m n) (t : Nat)   (M : MatchingQueryComplexity.Matching m n) {k s : Nat} {h : List Bool}   {out : Option (MatchingQueryComplexity.Matching m n)},   Eq (MatchingQueryComplexity.detRun S M k) (MatchingQueryComplexity.RunState.halted s h out) →     instLENat.le s t →       And         (∀ (j : Nat),           instLENat.le j s →             Eq (MatchingQueryComplexity.detRun (MatchingQueryComplexity.truncateDet S t) M j)               (MatchingQueryComplexity.detRun S M j))         (∀ (j : Nat),           instLTNat.lt j s →             Eq (MatchingQueryComplexity.detQueryAt (MatchingQueryComplexity.truncateDet S t) M j)               (MatchingQueryComplexity.detQueryAt S M j))",
+      "MatchingQueryComplexity.truncatedGreedyStrategy_cap": "∀ (m : MatchingQueryComplexity.Model) (n t : Nat) (ω : MatchingQueryComplexity.GreedyCoin m n)   (M : MatchingQueryComplexity.Matching m n),   ENNReal.instLE.le     (MatchingQueryComplexity.detCost ((MatchingQueryComplexity.truncatedGreedyStrategy m n t).strat ω) M) t.cast",
+      "MatchingQueryComplexity.truncatedGreedyStrategy_success_ge": "∀ (m : MatchingQueryComplexity.Model) (n t : Nat) (M : MatchingQueryComplexity.Matching m n),   And     (Real.instLE.le       (instHSub.hSub 1 (MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.greedyStrategy m n) M t.cast))       (MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.truncatedGreedyStrategy m n t) M))     (Real.instLE.le       (instHSub.hSub 1 (MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.greedyStrategy m n) M t.cast))       (MatchingQueryComplexity.clearProbOn (MatchingQueryComplexity.truncatedGreedyStrategy m n t) M))",
+      "MatchingQueryComplexity.mixedWeight_sum_one": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) {s : Real},   Real.instLE.le 0 s → Real.instLE.le s 1 → Eq (Finset.univ.sum fun o => MatchingQueryComplexity.mixedWeight m n s o) 1",
+      "MatchingQueryComplexity.mixedStrategy_reconstructProbOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) {s : Real} (hs0 : Real.instLE.le 0 s) (hs1 : Real.instLE.le s 1)   (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.mixedStrategy m n hs0 hs1) M) s",
+      "MatchingQueryComplexity.mixedStrategy_expectedCostOn": "∀ (m : MatchingQueryComplexity.Model) (n : Nat) {s : Real} (hs0 : Real.instLE.le 0 s) (hs1 : Real.instLE.le s 1)   (M : MatchingQueryComplexity.Matching m n),   Eq (MatchingQueryComplexity.expectedCostOn (MatchingQueryComplexity.mixedStrategy m n hs0 hs1) M)     (ENNReal.ofReal (instHMul.hMul s (MatchingQueryComplexity.AVal m n)))"
+    },
+    "verify_axiom_queries_count": 157,
+    "trusted_definition_surface": [
+      "MatchingQueryComplexity.AVal (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.AVal._proof_1 (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Action (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Action.casesOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Action.halt (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Action.query (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Action.rec (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.DetStrategy (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.GreedyCoin (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState.active (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState.attempt (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState.mk (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState.pairs (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.GreedyState.stage (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.Matching (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.c (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.c.match_1 (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.casesOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.knownSides (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.rec (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.Model.unrestricted (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy.Coin (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy.meas (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy.mk (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy.strat (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RandStrategy.μ (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.ResState (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.WF (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.active (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.consistent (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.decidableConsistent (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.deleted (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.feasible (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.init (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.isFresh (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.mk (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.posPairs (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.ResState.step (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.RunState (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RunState.casesOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RunState.halted (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RunState.rec (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.RunState.running (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.activeOf (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.activeOf._f (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.activeOf.match_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.allowedPair (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.appendVerify (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.appendVerify.match_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.appendVerify.match_3 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.buildMatching (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.clearProbOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.cumHist (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.cumHist._f (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.cumPairs (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.cumPairs._f (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.cumQueries (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.delAt (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.detCleared (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detCost (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detDropSum (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.detQueryAt (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detReconstructs (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detRun (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detRun._f (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detRun.match_1 (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detRun.match_3 (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detRun.match_5 (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.detStateAt (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.detStateAt.match_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.detStepDrop (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.detStepDrop.match_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.discreteMeasure (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.discreteMeasure._proof_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.edgeAnswer (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.expectedCostOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.findHalt (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.findHalt._f (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.findHalt.match_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.greedyDet (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyMeasure (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyQuery (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyQuery._proof_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyQuery._proof_2 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyQuery._proof_3 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyQuery._proof_4 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyReplay (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyReplay._f (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyReplay.match_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyReplay.match_3 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.greedyStrategy (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.hitPos (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.kVal (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.lookupMate (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.lookupMate.match_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.matchingPairs (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.matchingPairs._proof_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.matchingPairs._proof_2 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.matchingPairs._proof_3 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.mateIdx (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.mateIdx._proof_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.matesOf (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.matesOf_getElem_mateIdx._proof_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.missingSum (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.mixedStrategy (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.mixedStrategy._proof_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.mixedWeight (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.mixedWeight.match_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.mkEdge (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.pivotOf (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.potential (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.potential._proof_1 (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.replayAux (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.replayAux._f (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.replayAux.match_1 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.replayAux.match_3 (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.replayDrop (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.replayState (MatchingQueryComplexity.LowerBounds)",
+      "MatchingQueryComplexity.resHits (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.stepDrop (MatchingQueryComplexity.ResidualGraph)",
+      "MatchingQueryComplexity.truncateDet (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.truncateDet.match_1 (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.truncatedGreedyStrategy (MatchingQueryComplexity.UpperBounds)",
+      "MatchingQueryComplexity.uniformClearProb (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.uniformExpectedCost (MatchingQueryComplexity.Defs)",
+      "MatchingQueryComplexity.uniformReconstructProb (MatchingQueryComplexity.Defs)"
+    ],
+    "custom_definition_count": 131,
+    "spec_comparator_checked": 53,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 44,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "MatchingQueryComplexity.reconstruction_lower_tail": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → ↑t + ↑n < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - ↑t - ↑n) ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n))",
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), ENNReal.ofReal (MatchingQueryComplexity.uniformReconstructProb R * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.uniformExpectedCost R + ↑n",
+      "MatchingQueryComplexity.clearing_lower_tail": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → ↑t < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformClearProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - ↑t) ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n))",
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), ENNReal.ofReal (MatchingQueryComplexity.uniformClearProb R * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.uniformExpectedCost R",
+      "MatchingQueryComplexity.clearing_upper_bound_exists": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.reconstructProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n) (u : ℝ), 0 ≤ u → MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n)) ∧ MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * ↑n * (MatchingQueryComplexity.AVal m n + u)))",
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → (∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) → ∃ (M : MatchingQueryComplexity.Matching m n), ENNReal.ofReal (MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.expectedCostOn R M) ∧ ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (MatchingQueryComplexity.AVal m n)",
+      "MatchingQueryComplexity.worst_case_query_cap_window": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 < s → s < 1 → ∃ (C : ℝ), 0 < C ∧ ∀ (n : ℕ), 1 ≤ n → (∀ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → ↑m.c * ↑n ^ 2 / 4 - C * ↑n ^ (3 / 2) ≤ ↑t) ∧ ∃ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) ∧ ↑t ≤ ↑m.c * ↑n ^ 2 / 4 + C * ↑n ^ (3 / 2) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.clearProbOn R M",
+      "MatchingQueryComplexity.exponential_decay_below_threshold": "∀ (m : MatchingQueryComplexity.Model) (ε : ℝ), 0 < ε → ε < 1 → ∃ (α : ℝ) (N₀ : ℕ), 0 < α ∧ 1 ≤ N₀ ∧ ∀ (n t : ℕ), N₀ ≤ n → ↑t ≤ (1 - ε) * (↑m.c * ↑n ^ 2 / 4) → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-α * ↑n)",
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 ≤ s → s ≤ 1 → ∀ (n : ℕ), 1 ≤ n → (∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → ∃ (M : MatchingQueryComplexity.Matching m n), ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.expectedCostOn R M + ↑n ∧ ENNReal.ofReal (s * (↑m.c * ↑n ^ 2 / 4)) ≤ MatchingQueryComplexity.expectedCostOn R M + ↑n) ∧ ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M ≤ ENNReal.ofReal (s * (↑m.c * ↑n ^ 2 / 4) + ↑n)"
+    },
+    "statement_sha256": {
+      "MatchingQueryComplexity.reconstruction_lower_tail": "8b65378c12caac7ea254d4c1739ceb11baa213144c3da3390a824d8ab5ffd1b7",
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": "dedd1dbc009f93e643190858109e133816c487b5b74b3177a8a29716791b6e04",
+      "MatchingQueryComplexity.clearing_lower_tail": "237412e8c06fdccd56a2f58c172e49ab884b3f5a403e2df9444d46c2b2eb0d4d",
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": "d68f5b31dd6b99fe9eface3bf85fec33d1095a3215bba1a4018d4bc22bfd65e5",
+      "MatchingQueryComplexity.clearing_upper_bound_exists": "961d29d82e67a2a4a600b735122368e77f2ac57cd5b97bdb02521ece2c1323a3",
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": "9678e3b006edb4c51bc4d0e38b9569d148a34f90e2c6d37f17d2c081464fbbb2",
+      "MatchingQueryComplexity.worst_case_query_cap_window": "1ac8322bd4ce50ee47e3fdfbbe4e8cb9daa6eb7e895f9970158694cef8cb6d88",
+      "MatchingQueryComplexity.exponential_decay_below_threshold": "81044c9a5af9a1009d9d1ce34146242f7cc2864a113f783b190d4799f6d37579",
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": "df89d2ba38f28770ff870966242745f4dc1eac92033ce75cdf2aa919a801f501"
+    },
+    "binders": {
+      "MatchingQueryComplexity.reconstruction_lower_tail": 7,
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": 4,
+      "MatchingQueryComplexity.clearing_lower_tail": 7,
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": 4,
+      "MatchingQueryComplexity.clearing_upper_bound_exists": 3,
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": 3,
+      "MatchingQueryComplexity.worst_case_query_cap_window": 4,
+      "MatchingQueryComplexity.exponential_decay_below_threshold": 4,
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": 6
+    },
+    "witness_coverage": {
+      "MatchingQueryComplexity.reconstruction_lower_tail": "required",
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": "required",
+      "MatchingQueryComplexity.clearing_lower_tail": "required",
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": "required",
+      "MatchingQueryComplexity.clearing_upper_bound_exists": "required",
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": "required",
+      "MatchingQueryComplexity.worst_case_query_cap_window": "required",
+      "MatchingQueryComplexity.exponential_decay_below_threshold": "required",
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": "required"
+    },
+    "nonvacuity": {
+      "MatchingQueryComplexity.reconstruction_lower_tail": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (t : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n) (_ : ∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) (_ : ↑t + ↑n < MatchingQueryComplexity.AVal m n), True",
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n), True",
+      "MatchingQueryComplexity.clearing_lower_tail": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (t : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n) (_ : ∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) (_ : ↑t < MatchingQueryComplexity.AVal m n), True",
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n), True",
+      "MatchingQueryComplexity.clearing_upper_bound_exists": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n), True",
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n), True",
+      "MatchingQueryComplexity.worst_case_query_cap_window": "∃ (m : MatchingQueryComplexity.Model) (s : ℝ) (_ : 0 < s) (_ : s < 1), True",
+      "MatchingQueryComplexity.exponential_decay_below_threshold": "∃ (m : MatchingQueryComplexity.Model) (ε : ℝ) (_ : 0 < ε) (_ : ε < 1), True",
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": "∃ (m : MatchingQueryComplexity.Model) (s : ℝ) (_ : 0 ≤ s) (_ : s ≤ 1) (n : ℕ) (_ : 1 ≤ n), True"
+    },
+    "witnesses": {
+      "MatchingQueryComplexity.clearing_expected_cost_lower_bound": [
+        "MatchingQueryComplexity.Sanity.clearing_expected_cost_lower_bound_nonvacuous",
+        "MatchingQueryComplexity.Sanity.reconstruction_expected_cost_lower_bound_nonvacuous"
+      ],
+      "MatchingQueryComplexity.clearing_lower_tail": [
+        "MatchingQueryComplexity.Sanity.clearing_lower_tail_nonvacuous"
+      ],
+      "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost": [
+        "MatchingQueryComplexity.Sanity.clearing_optimal_worst_input_expected_cost_nonvacuous",
+        "MatchingQueryComplexity.Sanity.clearing_upper_bound_exists_nonvacuous"
+      ],
+      "MatchingQueryComplexity.clearing_upper_bound_exists": [
+        "MatchingQueryComplexity.Sanity.clearing_optimal_worst_input_expected_cost_nonvacuous",
+        "MatchingQueryComplexity.Sanity.clearing_upper_bound_exists_nonvacuous"
+      ],
+      "MatchingQueryComplexity.exponential_decay_below_threshold": [
+        "MatchingQueryComplexity.Sanity.exponential_decay_below_threshold_nonvacuous",
+        "MatchingQueryComplexity.Sanity.worst_case_query_cap_window_nonvacuous"
+      ],
+      "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound": [
+        "MatchingQueryComplexity.Sanity.clearing_expected_cost_lower_bound_nonvacuous",
+        "MatchingQueryComplexity.Sanity.reconstruction_expected_cost_lower_bound_nonvacuous"
+      ],
+      "MatchingQueryComplexity.reconstruction_lower_tail": [
+        "MatchingQueryComplexity.Sanity.reconstruction_lower_tail_nonvacuous"
+      ],
+      "MatchingQueryComplexity.worst_case_query_cap_window": [
+        "MatchingQueryComplexity.Sanity.exponential_decay_below_threshold_nonvacuous",
+        "MatchingQueryComplexity.Sanity.worst_case_query_cap_window_nonvacuous"
+      ],
+      "MatchingQueryComplexity.worst_input_expected_cost_tradeoff": [
+        "MatchingQueryComplexity.Sanity.worst_input_expected_cost_tradeoff_nonvacuous"
+      ]
+    },
+    "surface": [
+      "MatchingQueryComplexity.uniformReconstructProb",
+      "MatchingQueryComplexity.reconstructProbOn",
+      "MatchingQueryComplexity.RandStrategy",
+      "MatchingQueryComplexity.RandStrategy.mk",
+      "MatchingQueryComplexity.Action",
+      "MatchingQueryComplexity.Action.halt",
+      "MatchingQueryComplexity.Matching",
+      "MatchingQueryComplexity.allowedPair",
+      "MatchingQueryComplexity.Model.rec",
+      "MatchingQueryComplexity.Model.unrestricted",
+      "MatchingQueryComplexity.Model",
+      "MatchingQueryComplexity.Model.knownSides",
+      "MatchingQueryComplexity.Action.query",
+      "MatchingQueryComplexity.DetStrategy",
+      "MatchingQueryComplexity.detReconstructs",
+      "MatchingQueryComplexity.RunState.halted",
+      "MatchingQueryComplexity.RunState",
+      "MatchingQueryComplexity.RunState.running",
+      "MatchingQueryComplexity.detRun",
+      "MatchingQueryComplexity.edgeAnswer",
+      "MatchingQueryComplexity.RunState.rec",
+      "MatchingQueryComplexity.Action.rec",
+      "MatchingQueryComplexity.AVal",
+      "MatchingQueryComplexity.Model.c",
+      "MatchingQueryComplexity.detCost",
+      "MatchingQueryComplexity.detQueryAt",
+      "MatchingQueryComplexity.uniformExpectedCost",
+      "MatchingQueryComplexity.expectedCostOn",
+      "MatchingQueryComplexity.uniformClearProb",
+      "MatchingQueryComplexity.clearProbOn",
+      "MatchingQueryComplexity.detCleared",
+      "MatchingQueryComplexity.exceedProbOn"
+    ],
+    "domain_model_surface": [
+      "MatchingQueryComplexity.uniformReconstructProb",
+      "MatchingQueryComplexity.reconstructProbOn",
+      "MatchingQueryComplexity.RandStrategy",
+      "MatchingQueryComplexity.Action",
+      "MatchingQueryComplexity.Matching",
+      "MatchingQueryComplexity.allowedPair",
+      "MatchingQueryComplexity.Model",
+      "MatchingQueryComplexity.DetStrategy",
+      "MatchingQueryComplexity.detReconstructs",
+      "MatchingQueryComplexity.RunState",
+      "MatchingQueryComplexity.detRun",
+      "MatchingQueryComplexity.edgeAnswer",
+      "MatchingQueryComplexity.AVal",
+      "MatchingQueryComplexity.Model.c",
+      "MatchingQueryComplexity.detCost",
+      "MatchingQueryComplexity.detQueryAt",
+      "MatchingQueryComplexity.uniformExpectedCost",
+      "MatchingQueryComplexity.expectedCostOn",
+      "MatchingQueryComplexity.uniformClearProb",
+      "MatchingQueryComplexity.clearProbOn",
+      "MatchingQueryComplexity.detCleared",
+      "MatchingQueryComplexity.exceedProbOn"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.AVal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MatchingQueryComplexity.clearProbOn",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.clearing_upper_bound_exists",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MatchingQueryComplexity.detCost",
+        "details": [
+          "tsum"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MatchingQueryComplexity.exceedProbOn",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "MatchingQueryComplexity.kVal",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "MatchingQueryComplexity.reconstructProbOn",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.uniformClearProb",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.uniformExpectedCost",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ENNReal"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.uniformReconstructProb",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.reconstructProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_trivial_reconstructProbOn",
+        "statement": "MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model",
+          "MatchingQueryComplexity.RandStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.clearing_expected_cost_lower_bound_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n) (x : MatchingQueryComplexity.RandStrategy m n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.detReconstructs",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyDet",
+          "MatchingQueryComplexity.kVal",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_detReconstructs_greedy",
+        "statement": "MatchingQueryComplexity.detReconstructs (MatchingQueryComplexity.greedyDet fun (x : Fin 1) => Equiv.refl (Fin (MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.knownSides (1 - ↑x)))) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.exponential_decay_below_threshold_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (ε : ℝ) (_ : 0 < ε) (_ : ε < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.allowedPair",
+          "MatchingQueryComplexity.Model.unrestricted",
+          "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_self",
+        "statement": "MatchingQueryComplexity.allowedPair MatchingQueryComplexity.Model.unrestricted ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2⟩ ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2⟩ ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.uniformExpectedCost",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_uniformExpectedCost_greedy",
+        "statement": "MatchingQueryComplexity.uniformExpectedCost (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.knownSides 1) = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model.c",
+          "MatchingQueryComplexity.Model.knownSides"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_model_c_knownSides",
+        "statement": "MatchingQueryComplexity.Model.knownSides.c = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.Action",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Action.query",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4",
+          "MatchingQueryComplexity.Action.halt",
+          "MatchingQueryComplexity.Matching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_action_query_ne_halt",
+        "statement": "MatchingQueryComplexity.Action.query ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2⟩ ⟨1, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4⟩ ≠ MatchingQueryComplexity.Action.halt none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.clearing_upper_bound_exists_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.detCleared",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyDet",
+          "MatchingQueryComplexity.kVal",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_detCleared_greedy",
+        "statement": "MatchingQueryComplexity.detCleared (MatchingQueryComplexity.greedyDet fun (x : Fin 1) => Equiv.refl (Fin (MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.knownSides (1 - ↑x)))) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model",
+          "MatchingQueryComplexity.RandStrategy",
+          "MatchingQueryComplexity.RandStrategy.Coin",
+          "MatchingQueryComplexity.Matching",
+          "MatchingQueryComplexity.detCost",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.AVal"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.clearing_lower_tail_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (t : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n) (_ : ∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) (_ : ↑t < MatchingQueryComplexity.AVal m n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.Model.c",
+          "MatchingQueryComplexity.Model.unrestricted"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_model_c_unrestricted",
+        "statement": "MatchingQueryComplexity.Model.unrestricted.c ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.allowedPair",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides._proof_2"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides",
+        "statement": "MatchingQueryComplexity.allowedPair MatchingQueryComplexity.Model.knownSides ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2⟩ ⟨1, MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides._proof_2⟩ ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.edgeAnswer",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.defaultMatching",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer",
+        "statement": "MatchingQueryComplexity.edgeAnswer (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2⟩ ⟨1, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4⟩ = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model",
+          "MatchingQueryComplexity.RandStrategy",
+          "MatchingQueryComplexity.RandStrategy.Coin",
+          "MatchingQueryComplexity.Matching",
+          "MatchingQueryComplexity.detCost",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.AVal"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.reconstruction_lower_tail_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (t : ℕ) (_ : 1 ≤ n) (R : MatchingQueryComplexity.RandStrategy m n) (_ : ∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) (_ : ↑t + ↑n < MatchingQueryComplexity.AVal m n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Action",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Action.halt",
+          "MatchingQueryComplexity.Matching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_action_halt",
+        "statement": "MatchingQueryComplexity.Action.halt none = MatchingQueryComplexity.Action.halt none"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.kVal",
+          "MatchingQueryComplexity.Model.knownSides"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_kVal_knownSides",
+        "statement": "MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.knownSides 3 ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.detCost",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_detCost_halt",
+        "statement": "MatchingQueryComplexity.detCost ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.RunState",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.detRun",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching",
+          "MatchingQueryComplexity.RunState.running"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_detRun_halt",
+        "statement": "MatchingQueryComplexity.detRun ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 ≠ MatchingQueryComplexity.RunState.running []"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.exceedProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_trivial_exceedProbOn",
+        "statement": "MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model",
+          "MatchingQueryComplexity.RandStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.reconstruction_expected_cost_lower_bound_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n) (x : MatchingQueryComplexity.RandStrategy m n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.AVal",
+          "MatchingQueryComplexity.Model.unrestricted"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_AVal_unrestricted",
+        "statement": "MatchingQueryComplexity.AVal MatchingQueryComplexity.Model.unrestricted 2 ≠ 5 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.clearProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_trivial_clearProbOn",
+        "statement": "MatchingQueryComplexity.clearProbOn (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.exceedProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_trivial_exceedProbOn",
+        "statement": "MatchingQueryComplexity.exceedProbOn (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.expectedCostOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_trivial_expectedCostOn",
+        "statement": "MatchingQueryComplexity.expectedCostOn (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.AVal",
+          "MatchingQueryComplexity.Model.knownSides"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_AVal_knownSides",
+        "statement": "MatchingQueryComplexity.AVal MatchingQueryComplexity.Model.knownSides 2 = 5 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.detCost",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_detCost_halt",
+        "statement": "MatchingQueryComplexity.detCost ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.uniformExpectedCost",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_uniformExpectedCost_trivial",
+        "statement": "MatchingQueryComplexity.uniformExpectedCost (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.edgeAnswer",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.defaultMatching",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_edgeAnswer",
+        "statement": "MatchingQueryComplexity.edgeAnswer (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2⟩ ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2⟩ ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.worst_case_query_cap_window_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (s : ℝ) (_ : 0 < s) (_ : s < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.reconstructProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_greedy_reconstructProbOn",
+        "statement": "MatchingQueryComplexity.reconstructProbOn (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.worst_input_expected_cost_tradeoff_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (s : ℝ) (_ : 0 ≤ s) (_ : s ≤ 1) (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.RunState",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.detRun",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching",
+          "MatchingQueryComplexity.RunState.halted",
+          "MatchingQueryComplexity.Matching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_detRun_halt",
+        "statement": "MatchingQueryComplexity.detRun ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 = MatchingQueryComplexity.RunState.halted 0 [] none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.detQueryAt",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_detQueryAt_halt",
+        "statement": "MatchingQueryComplexity.detQueryAt ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 ≠ some (⟨0, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_2⟩, ⟨1, MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer._proof_4⟩)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.RunState",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RunState.running",
+          "MatchingQueryComplexity.RunState.halted",
+          "MatchingQueryComplexity.Matching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_runState_running_ne_halted",
+        "statement": "MatchingQueryComplexity.RunState.running [] ≠ MatchingQueryComplexity.RunState.halted 0 [] none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.detReconstructs",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_detReconstructs_halt",
+        "statement": "¬MatchingQueryComplexity.detReconstructs ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.uniformReconstructProb",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_uniformReconstructProb_greedy",
+        "statement": "MatchingQueryComplexity.uniformReconstructProb (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.knownSides 1) = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.kVal",
+          "MatchingQueryComplexity.Model.unrestricted"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_kVal_unrestricted",
+        "statement": "MatchingQueryComplexity.kVal MatchingQueryComplexity.Model.unrestricted 3 = 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.uniformClearProb",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_uniformClearProb_trivial",
+        "statement": "MatchingQueryComplexity.uniformClearProb (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.detQueryAt",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_detQueryAt_halt",
+        "statement": "MatchingQueryComplexity.detQueryAt ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) 0 = none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.Model"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.clearing_optimal_worst_input_expected_cost_nonvacuous",
+        "statement": "∃ (m : MatchingQueryComplexity.Model) (n : ℕ) (_ : 1 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.allowedPair",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_4"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides",
+        "statement": "MatchingQueryComplexity.allowedPair MatchingQueryComplexity.Model.knownSides ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2⟩ ⟨2, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_4⟩ = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.RunState",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RunState.running"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_runState_running",
+        "statement": "MatchingQueryComplexity.RunState.running [] = MatchingQueryComplexity.RunState.running []"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.clearProbOn",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_greedy_clearProbOn",
+        "statement": "MatchingQueryComplexity.clearProbOn (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.knownSides 1) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.allowedPair",
+          "MatchingQueryComplexity.Model.unrestricted",
+          "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2",
+          "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides._proof_2"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_unrestricted",
+        "statement": "MatchingQueryComplexity.allowedPair MatchingQueryComplexity.Model.unrestricted ⟨0, MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides._proof_2⟩ ⟨1, MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides._proof_2⟩ = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.detCleared",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.RandStrategy.strat",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_detCleared_halt",
+        "statement": "¬MatchingQueryComplexity.detCleared ((MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1).strat ()) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.knownSides 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.expectedCostOn",
+          "MatchingQueryComplexity.Model.unrestricted",
+          "MatchingQueryComplexity.greedyStrategy",
+          "MatchingQueryComplexity.defaultMatching"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_greedy_expectedCostOn",
+        "statement": "MatchingQueryComplexity.expectedCostOn (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.unrestricted 2) (MatchingQueryComplexity.defaultMatching MatchingQueryComplexity.Model.unrestricted 2) = ENNReal.ofReal 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "MatchingQueryComplexity.uniformReconstructProb",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.Sanity.trivialHaltStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_neg_uniformReconstructProb_trivial",
+        "statement": "MatchingQueryComplexity.uniformReconstructProb (MatchingQueryComplexity.Sanity.trivialHaltStrategy MatchingQueryComplexity.Model.knownSides 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "MatchingQueryComplexity.uniformClearProb",
+          "MatchingQueryComplexity.Model.knownSides",
+          "MatchingQueryComplexity.greedyStrategy"
+        ],
+        "name": "MatchingQueryComplexity.Sanity.sanity_pos_uniformClearProb_greedy",
+        "statement": "MatchingQueryComplexity.uniformClearProb (MatchingQueryComplexity.greedyStrategy MatchingQueryComplexity.Model.knownSides 1) = 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "MatchingQueryComplexity.Sanity.sanity_pos_AVal_knownSides",
+        "MatchingQueryComplexity.Sanity.sanity_pos_action_halt",
+        "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_knownSides",
+        "MatchingQueryComplexity.Sanity.sanity_pos_allowedPair_unrestricted",
+        "MatchingQueryComplexity.Sanity.sanity_pos_detCleared_greedy",
+        "MatchingQueryComplexity.Sanity.sanity_pos_detCost_halt",
+        "MatchingQueryComplexity.Sanity.sanity_pos_detQueryAt_halt",
+        "MatchingQueryComplexity.Sanity.sanity_pos_detReconstructs_greedy",
+        "MatchingQueryComplexity.Sanity.sanity_pos_detRun_halt",
+        "MatchingQueryComplexity.Sanity.sanity_pos_edgeAnswer",
+        "MatchingQueryComplexity.Sanity.sanity_pos_greedy_clearProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_pos_greedy_expectedCostOn",
+        "MatchingQueryComplexity.Sanity.sanity_pos_greedy_reconstructProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_pos_model_c_knownSides",
+        "MatchingQueryComplexity.Sanity.sanity_pos_runState_running",
+        "MatchingQueryComplexity.Sanity.sanity_pos_trivial_exceedProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_pos_uniformClearProb_greedy",
+        "MatchingQueryComplexity.Sanity.sanity_pos_uniformExpectedCost_greedy",
+        "MatchingQueryComplexity.Sanity.sanity_pos_uniformReconstructProb_greedy"
+      ],
+      "negative": [
+        "MatchingQueryComplexity.Sanity.sanity_neg_AVal_unrestricted",
+        "MatchingQueryComplexity.Sanity.sanity_neg_action_query_ne_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_knownSides",
+        "MatchingQueryComplexity.Sanity.sanity_neg_allowedPair_self",
+        "MatchingQueryComplexity.Sanity.sanity_neg_detCleared_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_detCost_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_detQueryAt_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_detReconstructs_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_detRun_halt",
+        "MatchingQueryComplexity.Sanity.sanity_neg_edgeAnswer",
+        "MatchingQueryComplexity.Sanity.sanity_neg_model_c_unrestricted",
+        "MatchingQueryComplexity.Sanity.sanity_neg_runState_running_ne_halted",
+        "MatchingQueryComplexity.Sanity.sanity_neg_trivial_clearProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_neg_trivial_exceedProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_neg_trivial_expectedCostOn",
+        "MatchingQueryComplexity.Sanity.sanity_neg_trivial_reconstructProbOn",
+        "MatchingQueryComplexity.Sanity.sanity_neg_uniformClearProb_trivial",
+        "MatchingQueryComplexity.Sanity.sanity_neg_uniformExpectedCost_trivial",
+        "MatchingQueryComplexity.Sanity.sanity_neg_uniformReconstructProb_trivial"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "c37b788615fcc567e5bf8e5dc84b854f6c1e1e1f5ba04b68e14ff4d27a59483a",
+      "reader_sha256": "79b9dd1a8f29ecf99b6aaaab3fb758336657c7b0a41acec2051d0ae0c4969ca1",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

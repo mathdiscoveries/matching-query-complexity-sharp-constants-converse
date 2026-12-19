@@ -1,0 +1,164 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstruction"
+  description: "For n >= 1, consider learning a uniformly hidden perfect matching on 2n labeled vertices via adaptive yes/no edge queries, either with known sides (c = 1, K_{n,n}) or unrestricted pairings (c = 2, K_{2n}), setting k_r = 1 + c(r - 1) and A_r = r + c r(r - 1)/4. Prior work established the Theta(n^2) randomized order (Mande, Sanyal, and Zamaraev, arXiv:2507.03151v2) and deterministic Omega(n^2) bound (Chakrabarti and Chen, arXiv:1712.01330v2). This pure-kernel Lean 4 package proves all 9 compared theorems unconditionally: exponential strong converses and expected-cost lower bounds in both the reconstruction and clearing models, a single randomized clearing strategy with exact expected cost A_n and sub-Gaussian upper tail, the exact clearing-model optimum A_n, the (c/4)n^2 + O(n^{3/2}) worst-case query-cap window, exponential decay below threshold, and the s(c/4)n^2 + O(n) expected-cost tradeoff. Zero sorry placeholders in the solution proofs, zero native_decide, standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "cs.CC", "math.PR"]
+  msc2020: ["05C70", "68Q17", "60C05"]
+
+sources:
+  - title: "Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstruction"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse"
+    relationship: other
+    author_endorsement: participated
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Complexity of learning matchings and half graphs via edge queries"
+    authors:
+      - "Nikhil S. Mande"
+      - "Swagato Sanyal"
+      - "Viktor Zamaraev"
+    id: "https://arxiv.org/abs/2507.03151"
+    type: paper
+    location: "https://arxiv.org/abs/2507.03151"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2507.03151v2 (Theorem 1.1 and Section 3.2 read directly). Establishes the prior Theta(n^2) randomized query-complexity order for known sides."
+  - title: "Time-Space Tradeoffs for the Memory Game"
+    authors:
+      - "Amit Chakrabarti"
+      - "Yining Chen"
+    id: "https://arxiv.org/abs/1712.01330"
+    type: paper
+    location: "https://arxiv.org/abs/1712.01330"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1712.01330v2 (Theorem 2 and Section 5 read directly). Establishes the deterministic Omega(n^2) bound and poses the randomized equality-query conjecture."
+  - title: "Locks and keys: How fast can you open several locks with too many keys?"
+    authors:
+      - "Olivier Marchal"
+    id: "https://arxiv.org/abs/1509.00844"
+    type: paper
+    location: "https://arxiv.org/abs/1509.00844"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1509.00844v1 (Sections 1-3, 5, and 7 read directly). Introduces Strategy 2 (one lock at a time) for n locks and N >= n keys; for N = n (the c = 1 clearing model), derives mean n(n+3)/4 and variance n(2n+5)(n-1)/72 (Eq. 3.5) and asks in Section 7 whether such strategies minimize expected trials, answered for N = n by clearing_optimal_worst_input_expected_cost (c = 1)."
+  - title: "Parallel Equivalence Class Sorting: Algorithms, Lower Bounds, and Distribution-Based Analysis"
+    authors:
+      - "William E. Devanny"
+      - "Michael T. Goodrich"
+      - "Kristopher Jetviroj"
+    id: "https://arxiv.org/abs/1605.03643"
+    type: paper
+    location: "https://arxiv.org/abs/1605.03643"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1605.03643v1 (Theorem 5 read directly). Establishes an Omega(n^2/f) equivalence-comparison lower bound for uniform class size f (quadratic order at f = 2)."
+  - title: "Query Complexity of Clustering with Side Information"
+    authors:
+      - "Arya Mazumdar"
+      - "Barna Saha"
+    id: "https://arxiv.org/abs/1706.07719"
+    type: paper
+    location: "https://arxiv.org/abs/1706.07719"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1706.07719v1 (Lemma 1 and Theorem 2 read directly). Establishes randomized adaptive Omega(nk) same-cluster query lower bounds for equal-size clusters without optimizing constants."
+  - title: "Active clustering for labeling training data"
+    authors:
+      - "Quentin Lutz"
+      - "Élie de Panafieu"
+      - "Alex Scott"
+      - "Maya Stein"
+    id: "https://arxiv.org/abs/2110.14521"
+    type: paper
+    location: "https://arxiv.org/abs/2110.14521"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2110.14521v1 (relevant theorems read directly). Characterizes average-case optimal chordal active-clustering algorithms over uniformly random set partitions."
+  - title: "Learning Partitions with Optimal Query and Round Complexities"
+    authors:
+      - "Hadley Black"
+      - "Arya Mazumdar"
+      - "Barna Saha"
+    id: "https://arxiv.org/abs/2505.05009"
+    type: paper
+    location: "https://arxiv.org/abs/2505.05009"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2505.05009v1 (Section 1 and Theorem 1.1 read directly). Studies deterministic round/query tradeoffs for k-partition learning under pairwise same-set queries."
+  - title: "Randomized Algorithms for Learning Partitions with Near Optimal Query Complexity in Constant Rounds"
+    authors:
+      - "Deeparnab Chakrabarty"
+      - "Aditi Dudeja"
+      - "David Saulpic"
+    id: "https://arxiv.org/abs/2608.02176"
+    type: paper
+    location: "https://arxiv.org/abs/2608.02176"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2608.02176v1 (Abstract and Section 2 read directly). Studies randomized constant-round tradeoffs for learning hidden partitions under PAIR queries."
+
+related_formalizations: []
+
+status:
+  scope: "Proves all 9 compared theorems in Solution.lean and MatchingQueryComplexity (9 of 9 compared declarations in comparator.json) in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0), with 157 standalone #print axioms queries in MatchingQueryComplexity/Verify.lean (9 compared, 148 supporting; excluding unqueried internal helpers), zero sorry outside Challenge.lean's 9 intentional specification placeholders, zero native_decide, and standard axioms only. Establishes an O(n^{3/2}) upper bound on the transition-window width; no matching Omega(n^{3/2}) lower bound on optimal window width is claimed or formalized."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human maintainer (Tyler B. Hughes) selected the problem scope, operated the automated workflow, and curated the repository without manually authoring or refereeing proofs; autonomous AI systems produced the written proof and Lean 4 formalization; mechanical proof checking is performed by the Lean 4 kernel (lake build, MatchingQueryComplexity/Verify.lean axiom checks, and MatchingQueryComplexity/Sanity.lean witness checks), with Palomar Comparator verification running after submission. Raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "ephemeral cloud build"
+      prompting_notes: "The human author built and operated the automated discovery and formalization pipeline; AI systems formalized the residual-graph switching injection, potential-drift supermartingale, randomized greedy upper bound, and asymptotic corollaries in Lean 4."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: human maintainer directed problem selection, workflow operation, and release curation; autonomous AI systems handled mathematical discovery and Lean 4 formalization; the Lean 4 kernel performs mechanical verification. Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Perfect matchings on 2n labeled vertices are modeled as involutions on Fin (2 * n) pairing only allowed pairs (opposite halves {0, ..., n-1} vs {n, ..., 2n-1} for knownSides, any distinct pair for unrestricted). Randomized algorithms are modeled over arbitrary probability spaces (Coin, mu) with measurable per-history actions and expected query cost in ENNReal (handling unbounded depth and infinite expectation without artificial truncation). No matching Omega(n^{3/2}) lower bound on transition-window width is claimed."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Verified by a full-kernel Lean 4.35.0 build covering 9 of 9 compared theorems in Solution.lean / comparator.json, 157 standalone #print axioms queries in MatchingQueryComplexity/Verify.lean (9 compared, 148 supporting), 49 Sanity.lean theorems (9 hypothesis-satisfiability witnesses, 20 affirmative, 20 negative definition tests), zero sorry outside Challenge.lean's 9 specification stubs, zero native_decide, and standard axioms only. A disjoint blind statement-fidelity assessment mapped and compared all 9 formal theorem statements and all 23 project-local definitions against the informal mathematical statements and a blind back-translation, plus all 20 flagged footgun checks, as documented in MatchingQueryComplexity/fidelity.json (Blocking reds: 0). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "MatchingQueryComplexity"
+  theorems:
+    - name: "reconstruction_lower_tail"
+      informal: "On a uniform input, every randomized algorithm making at most t queries with t + n < A_n has probability of perfect reconstruction at most exp(-(A_n - t - n)^2 / (2 n A_n))."
+    - name: "reconstruction_expected_cost_lower_bound"
+      informal: "Every randomized procedure achieving uniform-input reconstruction probability s satisfies s A_n <= E[cost] + n in ENNReal (expected cost at least s A_n - n)."
+    - name: "clearing_lower_tail"
+      informal: "In the clearing model, on a uniform input, every randomized algorithm making at most t queries with t < A_n clears every pair with probability at most exp(-(A_n - t)^2 / (2 n A_n))."
+    - name: "clearing_expected_cost_lower_bound"
+      informal: "In the clearing model, every randomized procedure achieving uniform-input clearing probability s has uniform-input expected query cost at least s A_n."
+    - name: "clearing_upper_bound_exists"
+      informal: "For every n >= 1 and model c in {1, 2}, there exists a single randomized strategy that clears and reconstructs every input with probability 1, exact expected cost A_n, and upper-tail probability Pr[cost > A_n + u] <= exp(-u^2 / (2 n A_n)) <= exp(-u^2 / (2 n (A_n + u))) for all u >= 0."
+    - name: "clearing_optimal_worst_input_expected_cost"
+      informal: "In the clearing model at success probability 1, the optimal worst-input expected query cost is exactly A_n for every n >= 1 and both models."
+    - name: "worst_case_query_cap_window"
+      informal: "For every fixed success requirement s in (0, 1) and model c in {1, 2}, there exists C > 0 such that for all n >= 1, the least worst-case query cap over all inputs lies within (c/4) n^2 +/- C n^{3/2} (an O(n^{3/2}) upper bound on the transition-window width)."
+    - name: "exponential_decay_below_threshold"
+      informal: "For every fixed fraction eps in (0, 1) and model c in {1, 2}, there exist alpha > 0 and N_0 >= 1 such that for all n >= N_0, every randomized algorithm making at most t <= (1 - eps) (c/4) n^2 queries achieves uniform-input reconstruction probability at most exp(-alpha n)."
+    - name: "worst_input_expected_cost_tradeoff"
+      informal: "For every s in [0, 1], model c in {1, 2}, and n >= 1, every randomized algorithm achieving reconstruction probability >= s on every input incurs expected cost satisfying s A_n <= E[cost] + n and s (c/4) n^2 <= E[cost] + n on some input, while mixing the clearing strategy with quitting immediately achieves reconstruction probability s and exact expected cost s A_n <= s (c/4) n^2 + n on every input."

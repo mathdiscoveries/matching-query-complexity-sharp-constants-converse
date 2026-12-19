@@ -1,0 +1,182 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import MatchingQueryComplexity
+
+/-!
+# Axiom Verification (`MatchingQueryComplexity.Verify`)
+
+Audits all 157 public theorems and lemmas in `MatchingQueryComplexity` via `#print axioms`
+(including all 9 compared theorems declared in `Challenge.lean` and `comparator.json`).
+-/
+
+-- Compared headline theorems (`Challenge.lean` / `comparator.json`)
+#print axioms MatchingQueryComplexity.reconstruction_lower_tail
+#print axioms MatchingQueryComplexity.reconstruction_expected_cost_lower_bound
+#print axioms MatchingQueryComplexity.clearing_lower_tail
+#print axioms MatchingQueryComplexity.clearing_expected_cost_lower_bound
+#print axioms MatchingQueryComplexity.clearing_upper_bound_exists
+#print axioms MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost
+#print axioms MatchingQueryComplexity.worst_case_query_cap_window
+#print axioms MatchingQueryComplexity.exponential_decay_below_threshold
+#print axioms MatchingQueryComplexity.worst_input_expected_cost_tradeoff
+
+-- Analytics
+#print axioms MatchingQueryComplexity.Model.c_pos
+#print axioms MatchingQueryComplexity.Model.c_le_two
+#print axioms MatchingQueryComplexity.Model.c_real_pos
+#print axioms MatchingQueryComplexity.Model.c_real_le_two
+#print axioms MatchingQueryComplexity.kVal_pos
+#print axioms MatchingQueryComplexity.kVal_succ
+#print axioms MatchingQueryComplexity.kVal_knownSides
+#print axioms MatchingQueryComplexity.kVal_unrestricted
+#print axioms MatchingQueryComplexity.AVal_zero
+#print axioms MatchingQueryComplexity.AVal_succ
+#print axioms MatchingQueryComplexity.AVal_sub_pred
+#print axioms MatchingQueryComplexity.AVal_eq_sum
+#print axioms MatchingQueryComplexity.AVal_pos
+#print axioms MatchingQueryComplexity.AVal_ge_lead
+#print axioms MatchingQueryComplexity.AVal_le_lead_add_n
+#print axioms MatchingQueryComplexity.two_mul_n_mul_AVal_le
+#print axioms MatchingQueryComplexity.half_kVal_succ_le_n
+#print axioms MatchingQueryComplexity.kr_sq_bound
+#print axioms MatchingQueryComplexity.exp_chord_bound
+#print axioms MatchingQueryComplexity.neg_log_rate_bound
+#print axioms MatchingQueryComplexity.lower_tail_exponent_bound
+#print axioms MatchingQueryComplexity.half_exp_add_exp_neg_le
+#print axioms MatchingQueryComplexity.exp_add_exp_neg_mono
+#print axioms MatchingQueryComplexity.uniform_mgf_bound
+#print axioms MatchingQueryComplexity.upper_tail_exp_mono
+
+-- ResidualGraph
+#print axioms MatchingQueryComplexity.allowedPair_symm
+#print axioms MatchingQueryComplexity.allowedPair_self
+#print axioms MatchingQueryComplexity.allowedPair_ne
+#print axioms MatchingQueryComplexity.allowedPair_trans_mate
+#print axioms MatchingQueryComplexity.Matching.invol
+#print axioms MatchingQueryComplexity.Matching.allowed
+#print axioms MatchingQueryComplexity.Matching.ne_mate
+#print axioms MatchingQueryComplexity.Matching.mate_eq_iff
+#print axioms MatchingQueryComplexity.Matching.injective
+#print axioms MatchingQueryComplexity.edgeAnswer_symm
+#print axioms MatchingQueryComplexity.Matching.nonempty
+#print axioms MatchingQueryComplexity.Matching.card_pos
+#print axioms MatchingQueryComplexity.mkEdge_symm
+#print axioms MatchingQueryComplexity.mkEdge_idem
+#print axioms MatchingQueryComplexity.mkEdge_eq_iff
+#print axioms MatchingQueryComplexity.mkEdge_endpoints
+#print axioms MatchingQueryComplexity.mkEdge_mem_pair
+#print axioms MatchingQueryComplexity.mkEdge_mate_iff
+#print axioms MatchingQueryComplexity.mkEdge_allowed
+#print axioms MatchingQueryComplexity.ResState.wf_init
+#print axioms MatchingQueryComplexity.ResState.WF.step
+#print axioms MatchingQueryComplexity.ResState.WF.mate_mem_active
+#print axioms MatchingQueryComplexity.ResState.WF.inactive_mate_eq
+#print axioms MatchingQueryComplexity.ResState.WF.redundant_answer_const
+#print axioms MatchingQueryComplexity.ResState.WF.consistent_step_iff
+#print axioms MatchingQueryComplexity.ResState.WF.consistent_of_step
+#print axioms MatchingQueryComplexity.ResState.WF.active_mates_card
+#print axioms MatchingQueryComplexity.switch_inequality
+#print axioms MatchingQueryComplexity.potential_init
+#print axioms MatchingQueryComplexity.potential_empty
+#print axioms MatchingQueryComplexity.stepDrop_nonneg
+#print axioms MatchingQueryComplexity.stepDrop_redundant
+#print axioms MatchingQueryComplexity.potential_diff_miss
+#print axioms MatchingQueryComplexity.potential_diff_hit
+#print axioms MatchingQueryComplexity.stepDrop_le_n
+#print axioms MatchingQueryComplexity.sum_stepDrop_le_card
+#print axioms MatchingQueryComplexity.sum_exp_stepDrop_le
+
+-- LowerBounds
+#print axioms MatchingQueryComplexity.detRun_halted_mono
+#print axioms MatchingQueryComplexity.detRun_running_inv
+#print axioms MatchingQueryComplexity.detRun_halted_inv
+#print axioms MatchingQueryComplexity.detRun_running_of_lt
+#print axioms MatchingQueryComplexity.detQueryAt_isSome_iff_running
+#print axioms MatchingQueryComplexity.detQueryAt_none_of_halted
+#print axioms MatchingQueryComplexity.detRun_running_of_lt_halted
+#print axioms MatchingQueryComplexity.detCost_eq_of_halted
+#print axioms MatchingQueryComplexity.detCost_ge_of_running
+#print axioms MatchingQueryComplexity.detRun_halted_of_detCost_le
+#print axioms MatchingQueryComplexity.replayAux_wf
+#print axioms MatchingQueryComplexity.replayState_wf
+#print axioms MatchingQueryComplexity.replayAux_telescoping
+#print axioms MatchingQueryComplexity.replayDrop_ge_potential_diff
+#print axioms MatchingQueryComplexity.replayAux_append_one
+#print axioms MatchingQueryComplexity.detRun_prefix_queries
+#print axioms MatchingQueryComplexity.replayAux_append_of_running
+#print axioms MatchingQueryComplexity.replayState_append_of_running
+#print axioms MatchingQueryComplexity.replayDrop_append_of_running
+#print axioms MatchingQueryComplexity.running_fiber_eq_feasible
+#print axioms MatchingQueryComplexity.detStepDrop_nonneg
+#print axioms MatchingQueryComplexity.detDropSum_zero
+#print axioms MatchingQueryComplexity.detDropSum_succ
+#print axioms MatchingQueryComplexity.detDropSum_eq_sum
+#print axioms MatchingQueryComplexity.detStateAt_consistent
+#print axioms MatchingQueryComplexity.detStateAt_active_antitone
+#print axioms MatchingQueryComplexity.detStateAt_not_active_after_hit
+#print axioms MatchingQueryComplexity.detDropSum_ge_AVal_of_cleared_by
+#print axioms MatchingQueryComplexity.sum_detStepDrop_le
+#print axioms MatchingQueryComplexity.det_clearing_expected_cost_le
+#print axioms MatchingQueryComplexity.det_mgf_le
+#print axioms MatchingQueryComplexity.det_clearing_lower_tail
+#print axioms MatchingQueryComplexity.matchingPairs_length
+#print axioms MatchingQueryComplexity.matchingPairs_mem_mate
+#print axioms MatchingQueryComplexity.matchingPairs_covers
+#print axioms MatchingQueryComplexity.findHalt_eq_none_of_running
+#print axioms MatchingQueryComplexity.findHalt_append_of_halted
+#print axioms MatchingQueryComplexity.detRun_appendVerify_prefix
+#print axioms MatchingQueryComplexity.appendVerify_after_halt
+#print axioms MatchingQueryComplexity.appendVerify_cost_le
+#print axioms MatchingQueryComplexity.detCleared_appendVerify_of_reconstructs
+#print axioms MatchingQueryComplexity.det_reconstruction_expected_cost_le
+#print axioms MatchingQueryComplexity.det_reconstruction_lower_tail
+#print axioms MatchingQueryComplexity.measurableSet_detRun_eq
+#print axioms MatchingQueryComplexity.measurableSet_detQueryAt_eq
+#print axioms MatchingQueryComplexity.measurableSet_detQueryAt_isSome
+#print axioms MatchingQueryComplexity.measurable_detCost
+#print axioms MatchingQueryComplexity.measurableSet_detReconstructs
+#print axioms MatchingQueryComplexity.measurableSet_detCleared
+
+-- UpperBounds
+#print axioms MatchingQueryComplexity.discreteMeasure_apply
+#print axioms MatchingQueryComplexity.discreteMeasure_isProbability
+#print axioms MatchingQueryComplexity.lintegral_discreteMeasure
+#print axioms MatchingQueryComplexity.sum_perm_symm_apply
+#print axioms MatchingQueryComplexity.sum_fin_succ_eq
+#print axioms MatchingQueryComplexity.greedyMeasure_isProbability
+#print axioms MatchingQueryComplexity.activeOf_inv
+#print axioms MatchingQueryComplexity.activeOf_nonempty
+#print axioms MatchingQueryComplexity.active_mates_card_of_inv
+#print axioms MatchingQueryComplexity.matesOf_length
+#print axioms MatchingQueryComplexity.mate_mem_matesOf
+#print axioms MatchingQueryComplexity.matesOf_getElem_mateIdx
+#print axioms MatchingQueryComplexity.matesOf_nodup
+#print axioms MatchingQueryComplexity.hitPos_lt
+#print axioms MatchingQueryComplexity.greedyReplay_append
+#print axioms MatchingQueryComplexity.cumPairs_inv
+#print axioms MatchingQueryComplexity.buildMatching_cumPairs_n
+#print axioms MatchingQueryComplexity.greedyDet_trace
+#print axioms MatchingQueryComplexity.greedyDet_cost_eq
+#print axioms MatchingQueryComplexity.greedyDet_reconstructs
+#print axioms MatchingQueryComplexity.greedyDet_cleared
+#print axioms MatchingQueryComplexity.cumQueries_eq_sum_fin
+#print axioms MatchingQueryComplexity.sum_stage_means_eq_AVal
+#print axioms MatchingQueryComplexity.greedy_coord_avg
+#print axioms MatchingQueryComplexity.greedy_avg_cost_eq_AVal
+#print axioms MatchingQueryComplexity.greedy_mgf_bound
+#print axioms MatchingQueryComplexity.greedyStrategy_clearProbOn
+#print axioms MatchingQueryComplexity.greedyStrategy_reconstructProbOn
+#print axioms MatchingQueryComplexity.greedyStrategy_expectedCostOn
+#print axioms MatchingQueryComplexity.greedyStrategy_exceedProbOn
+#print axioms MatchingQueryComplexity.truncateDet_cost_le
+#print axioms MatchingQueryComplexity.truncateDet_agrees_of_halted
+#print axioms MatchingQueryComplexity.truncatedGreedyStrategy_cap
+#print axioms MatchingQueryComplexity.truncatedGreedyStrategy_success_ge
+#print axioms MatchingQueryComplexity.mixedWeight_sum_one
+#print axioms MatchingQueryComplexity.mixedStrategy_reconstructProbOn
+#print axioms MatchingQueryComplexity.mixedStrategy_expectedCostOn

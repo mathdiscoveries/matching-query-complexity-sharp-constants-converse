@@ -1,0 +1,436 @@
+{
+  "schema_version": 2,
+  "target": "MatchingQueryComplexity",
+  "discipline": "tcs",
+  "sources_sha256": "454f4828add3223232657488813a35753d5461864576b5972575826497502408",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 157,
+    "specification_definitions": 23,
+    "compared_theorems": 9,
+    "supporting": 148,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, not every internal helper declaration. The 157 reports cover 9 compared and 148 supporting results. The 23 source declarations comprise 22 reachable definitions plus kVal and are counted separately."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "On a uniform input, every randomized algorithm making at most `t` queries with `t + n < A_n` has probability of perfect reconstruction at most `exp(-(A_n - t - n)^2 / (2 n A_n))`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "lean_statement_sha256": "8b65378c12caac7ea254d4c1739ceb11baa213144c3da3390a824d8ab5ffd1b7",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.reconstruction_lower_tail_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "On a uniform input, every randomized procedure achieving perfect-reconstruction probability `s` satisfies `s A_n <= E[cost] + n` (expected cost at least `s A_n - n`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound",
+      "lean_statement_sha256": "dedd1dbc009f93e643190858109e133816c487b5b74b3177a8a29716791b6e04",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.reconstruction_expected_cost_lower_bound_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "In the clearing model (requiring a positive query for every pair of the hidden matching), on a uniform input, every randomized algorithm making at most `t` queries with `t < A_n` clears the matching with probability at most `exp(-(A_n - t)^2 / (2 n A_n))`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.clearing_lower_tail",
+      "lean_statement_sha256": "237412e8c06fdccd56a2f58c172e49ab884b3f5a403e2df9444d46c2b2eb0d4d",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.clearing_lower_tail_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "In the clearing model, every randomized procedure achieving uniform-input clearing probability `s` has uniform-input expected query cost at least `s A_n`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.clearing_expected_cost_lower_bound",
+      "lean_statement_sha256": "d68f5b31dd6b99fe9eface3bf85fec33d1095a3215bba1a4018d4bc22bfd65e5",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.clearing_expected_cost_lower_bound_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For every `n >= 1` and both models `c in {1, 2}`, a single randomized algorithm clears and reconstructs every input with probability `1`, exact expected query cost `A_n`, and probability of exceeding `A_n + u` at most `exp(-u^2 / (2 n A_n)) <= exp(-u^2 / (2 n (A_n + u)))` for all `u >= 0`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.clearing_upper_bound_exists",
+      "lean_statement_sha256": "961d29d82e67a2a4a600b735122368e77f2ac57cd5b97bdb02521ece2c1323a3",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.clearing_upper_bound_exists_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "In the clearing model at success probability `1`, the optimal worst-input expected query cost is exactly `A_n` for every `n >= 1` and both models `c in {1, 2}`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost",
+      "lean_statement_sha256": "9678e3b006edb4c51bc4d0e38b9569d148a34f90e2c6d37f17d2c081464fbbb2",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.clearing_optimal_worst_input_expected_cost_nonvacuous"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For every fixed success requirement `s in (0, 1)` and both models `c in {1, 2}`, the least worst-case query cap over all inputs lies in `(c / 4) n^2 +/- C n^{3/2}` for a constant `C > 0` depending only on `s` (establishing sharp leading constants `(1 / 4) n^2` for known sides and `(1 / 2) n^2` for unrestricted pairings, and an `O(n^{3/2})` upper bound on the transition-window width; no matching `Omega(n^{3/2})` lower bound on optimal window width is claimed).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "lean_statement_sha256": "1ac8322bd4ce50ee47e3fdfbbe4e8cb9daa6eb7e895f9970158694cef8cb6d88",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.worst_case_query_cap_window_nonvacuous"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "For every fixed fraction `eps in (0, 1)` and both models `c in {1, 2}`, there exist `alpha > 0` and `N_0 >= 1` such that for all `n >= N_0`, every randomized algorithm making at most `t <= (1 - eps) (c / 4) n^2` queries has uniform-input perfect-reconstruction probability at most `exp(-alpha n)`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "lean_statement_sha256": "81044c9a5af9a1009d9d1ce34146242f7cc2864a113f783b190d4799f6d37579",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.exponential_decay_below_threshold_nonvacuous"
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "For every fixed success requirement `s in [0, 1]`, both models `c in {1, 2}`, and every `n >= 1`, the least worst-input expected query cost for reconstruction probability at least `s` on every input satisfies `s A_n - n <= E[cost]` (hence `s (c / 4) n^2 - n <= E[cost]`) for every algorithm on some input, and is achieved within `s A_n <= s (c / 4) n^2 + n` on every input by mixing the always-correct clearing algorithm with quitting immediately.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+      "lean_statement_sha256": "df89d2ba38f28770ff870966242745f4dc1eac92033ce75cdf2aa919a801f501",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "MatchingQueryComplexity.Sanity.worst_input_expected_cost_tradeoff_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "MatchingQueryComplexity.AVal",
+      "kind": "division_operator",
+      "justification": "The cast of r fixes real arithmetic throughout the product. The constant real divisor 4 is nonzero, retaining fractional means such as 5/2."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.AVal",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction is (r : ℝ) − 1. Even at r=0 the difference is −1 and the prefactor r makes the correction zero."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearProbOn",
+      "kind": "junk_value_api",
+      "justification": "The coverage event is measurable by measurableSet_detCleared. Its measure is bounded by the probability of the entire coin space, 1, so toReal cannot receive infinity."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+      "kind": "division_operator",
+      "justification": "For n≥1, AVal m n≥n because c n(n−1)/4≥0. Thus 2nA_n is strictly positive in ℝ."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+      "kind": "nat_truncating_sub",
+      "justification": "AVal has real codomain and t is cast before subtraction. The strict hypothesis t<A_n gives a positive real gap even at t=0."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearing_upper_bound_exists",
+      "kind": "division_operator",
+      "justification": "Both real denominators are positive since n≥1 and A_n+u≥A_n≥n. For u=0 both exponents equal zero. For u>0 the larger denominator weakens the bound."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.detCost",
+      "kind": "junk_value_api",
+      "justification": "The ENNReal sum of nonnegative indicators is the supremum of finite subsums. A halted run has exactly its recorded number of ones by detCost_eq_of_halted. A forever-running strategy contributes one at every index and has cost ⊤."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.exceedProbOn",
+      "kind": "junk_value_api",
+      "justification": "measurable_detCost gives a measurable strict upper event. Its mass is at most 1, making toReal lossless. For the theorem threshold A_n+u≥1, ofReal also preserves the strict comparison."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "kind": "division_operator",
+      "justification": "The threshold uses the real product of c and n² divided by the fixed positive real 4. Fractional values are compared to the cast natural cap without rounding up."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "kind": "nat_truncating_sub",
+      "justification": "ε is real and lies strictly between 0 and 1. Hence 1−ε is a positive real, and −α in the exponent is real negation."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.kVal",
+      "kind": "nat_truncating_sub",
+      "justification": "Here subtraction really is natural. On the active range r≥1 it gives the ordinary predecessor, as in kVal_knownSides and kVal_unrestricted. At r=0 kVal returns 1. AVal_eq_sum starts at index 1 and uses no zero-stage mate count."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.reconstructProbOn",
+      "kind": "junk_value_api",
+      "justification": "measurableSet_detReconstructs covers the finite correct halt event. The coin measure has total mass 1, so its restriction to this event is finite and toReal preserves the probability."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "kind": "division_operator",
+      "justification": "The positive n and A_n≥n give 2nA_n>0. Real division applies to the negative of the squared gap, with no zero-denominator branch."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "kind": "nat_truncating_sub",
+      "justification": "Both t and n are real casts in A_n−t−n. The hypothesis t+n<A_n ensures strict positivity before squaring."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformClearProb",
+      "kind": "division_operator",
+      "justification": "Pairing label i with i+n for i<n gives a matching in both models. The real cardinality divisor is positive, so the average covers all matchings even when there is just one."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformExpectedCost",
+      "kind": "division_operator",
+      "justification": "Matching.card_pos and finiteness give a positive natural cardinality whose ENNReal cast is neither zero nor ⊤. Multiplication by its inverse preserves any infinite summand."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformReconstructProb",
+      "kind": "division_operator",
+      "justification": "Matching.card_pos holds for each m,n. Its cast to ℝ is strictly positive. Division therefore normalizes the success sum by the actual number of inputs."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "kind": "division_operator",
+      "justification": "Both leading terms divide in ℝ by 4. Each power explicitly has exponent (3 / 2 : ℝ) in Challenge.lean. The nonzero real divisor 2 yields three halves in both inequalities."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "kind": "nat_truncating_sub",
+      "justification": "The lower endpoint subtracts C times a real power from a real leading term. A negative result remains negative and is compared with the real cast of t."
+    },
+    {
+      "declaration": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+      "kind": "division_operator",
+      "justification": "The two leading-term expressions divide by 4 in ℝ before ofReal. The products are nonnegative by s≥0 and the upper expression adds n before conversion. There is no integer division or clipping."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "MatchingQueryComplexity.Model",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two constructors choose a disclosed bipartition or arbitrary pairings. Both are quantified in every result."
+    },
+    {
+      "decl": "MatchingQueryComplexity.Model.c",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The tags give 1 and 2 respectively. They encode the two degree formulas without introducing a continuous graph parameter."
+    },
+    {
+      "decl": "MatchingQueryComplexity.kVal",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Derived quantity for the two allowed graphs.",
+      "restrictions": [
+        "The candidate count is interpreted only for an active stage r ≥ 1."
+      ],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "qualified",
+      "notes": "With r active pairs a vertex has r possible partners across the partition or 2r−1 other vertices. This counts candidates before deletions. At zero the total function returns 1 and there is no active vertex."
+    },
+    {
+      "decl": "MatchingQueryComplexity.AVal",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Derived quantity for the two allowed graphs.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Summing the mean positions (k_i+1)/2 from 1 to r gives r+c r(r−1)/4 in real arithmetic, including zero for the empty sum. This is a derived benchmark, not a premise about all strategies."
+    },
+    {
+      "decl": "MatchingQueryComplexity.allowedPair",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "XOR of membership in the first n labels gives every cross edge. Inequality gives every nonloop edge. Either test is symmetric, and relabeling encodes any known partition."
+    },
+    {
+      "decl": "MatchingQueryComplexity.Matching",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "An allowed involution has only two-cycles. Each unordered perfect matching determines exactly one mate function, with no orientation or enumeration weights. Both families contain the pairing i with i+n."
+    },
+    {
+      "decl": "MatchingQueryComplexity.Action",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A query accepts any ordered pair. Self and prohibited edges give a known false answer at unit cost. Reversal gives the same bit. Halting with none represents failure, so discarding invalid guesses loses no success."
+    },
+    {
+      "decl": "MatchingQueryComplexity.DetStrategy",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A fixed tape and Boolean prefix determine all previous queries by replay. Any adaptive tree therefore extends to a total history map by filling unused branches arbitrarily. Depth and memory are unrestricted."
+    },
+    {
+      "decl": "MatchingQueryComplexity.RunState",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two constructors distinguish ongoing histories from terminal count, history and optional guess. Arbitrary constructor fields do not give the strategy an input channel. Only detRun supplies states."
+    },
+    {
+      "decl": "MatchingQueryComplexity.edgeAnswer",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Testing whether the mate of x equals y is exactly one adjacency bit. Involution gives symmetry and the allowed-edge condition rules out positive loops. No label is returned."
+    },
+    {
+      "decl": "MatchingQueryComplexity.detRun",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "At time zero only immediate halting can produce an output. Each live successor appends one oracle bit and may halt immediately. Terminals persist. Induction gives history length k while running and the recorded query count at halt."
+    },
+    {
+      "decl": "MatchingQueryComplexity.detQueryAt",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Index j inspects the choice after j answers. A live query returns its endpoints even on a miss or repeat. A halted run supplies no later queries."
+    },
+    {
+      "decl": "MatchingQueryComplexity.detCost",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Unit query count with the indicated expectation or tail functional.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each issued query contributes one. A halt after q answers costs q, and an infinite sequence has unbounded partial sums in ENNReal. No runtime or storage charge enters."
+    },
+    {
+      "decl": "MatchingQueryComplexity.detReconstructs",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Success is a finite halt with the actual matching. An immediate correct guess qualifies, whereas failure, a wrong guess and infinite play do not. No verification queries are required."
+    },
+    {
+      "decl": "MatchingQueryComplexity.detCleared",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Positive coverage is the additional clearing objective on this oracle.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every true edge must occur in the query sequence. Either orientation certifies both endpoints by involution. No additional output or halt is required. Infinite play after coverage still costs infinity."
+    },
+    {
+      "decl": "MatchingQueryComplexity.RandStrategy",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The input-independent coin selects a whole deterministic tree. A random tape can supply adaptive fresh coins by replay. Measurable action fibers suffice for every finite transcript and countable success event. There is no finite-support, bounded-depth or computability assumption."
+    },
+    {
+      "decl": "MatchingQueryComplexity.reconstructProbOn",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For fixed M the measure of the finite correct halt event integrates only private randomness. Its mass lies in [0,1], so conversion to real preserves it."
+    },
+    {
+      "decl": "MatchingQueryComplexity.uniformReconstructProb",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A real average over all mate functions gives the uniform input success rate. The common coin law prevents input-dependent random advice."
+    },
+    {
+      "decl": "MatchingQueryComplexity.clearProbOn",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Positive coverage is the additional clearing objective on this oracle.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For a fixed M, finite intersection over endpoints of countable unions over query times measures full coverage. An inferred edge alone never counts."
+    },
+    {
+      "decl": "MatchingQueryComplexity.uniformClearProb",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Positive coverage is the additional clearing objective on this oracle.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The arithmetic mean gives each labeled matching equal weight, with no conditioning on eventual halt or successful reconstruction."
+    },
+    {
+      "decl": "MatchingQueryComplexity.expectedCostOn",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Unit query count with the indicated expectation or tail functional.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The nonnegative integral over the fixed coin law includes failures and permits infinite cost or expectation. There is no integrability hypothesis."
+    },
+    {
+      "decl": "MatchingQueryComplexity.uniformExpectedCost",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Unit query count with the indicated expectation or tail functional.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The finite sum divided by the positive finite matching count is the uniform expectation in ENNReal. Any infinite term survives normalization."
+    },
+    {
+      "decl": "MatchingQueryComplexity.exceedProbOn",
+      "discipline": "tcs",
+      "canonical_reference": "Mande, Sanyal and Zamaraev, arXiv:2507.03151v2, Thm. 1.1 and §3.2 (permutation-matrix edge queries). Chakrabarti and Chen, arXiv:1712.01330v2, Thm. 2 and §5 (pairwise equality queries). Unit query count with the indicated expectation or tail functional.",
+      "restrictions": [
+        "The usual real-threshold interpretation requires x ≥ 0. The bound is stated for x = A_n + u with u ≥ 0 and n ≥ 1."
+      ],
+      "stated_in": [
+        "theorem",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "Strict ofReal(x) < cost excludes ties and includes infinite cost. Negative x would be clipped to zero, changing the event for zero-cost runs. C5 always uses x=A_n+u≥1."
+    }
+  ]
+}

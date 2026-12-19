@@ -1,0 +1,524 @@
+{
+  "definitions": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "MatchingQueryComplexity.AVal.eq_1",
+          "statement": "∀ (m : MatchingQueryComplexity.Model) (r : ℕ), MatchingQueryComplexity.AVal m r = (↑r : ℝ) + (↑m.c : ℝ) * (↑r : ℝ) * ((↑r : ℝ) - 1) / 4"
+        }
+      ],
+      "kind": "def",
+      "name": "MatchingQueryComplexity.AVal",
+      "type": "MatchingQueryComplexity.Model → ℕ → ℝ",
+      "value": "fun (m : MatchingQueryComplexity.Model) (r : ℕ) => ↑r + ↑m.c * ↑r * (↑r - 1) / 4",
+      "value_typed": "fun (m : MatchingQueryComplexity.Model) (r : ℕ) => (↑r : ℝ) + (↑m.c : ℝ) * (↑r : ℝ) * ((↑r : ℝ) - 1) / 4"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "x",
+              "type": "Fin (2 * n)"
+            },
+            {
+              "binder": "explicit",
+              "name": "y",
+              "type": "Fin (2 * n)"
+            }
+          ],
+          "name": "MatchingQueryComplexity.Action.query",
+          "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → Fin (2 * n) → Fin (2 * n) → MatchingQueryComplexity.Action m n"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "out",
+              "type": "Option (MatchingQueryComplexity.Matching m n)"
+            }
+          ],
+          "name": "MatchingQueryComplexity.Action.halt",
+          "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → Option (MatchingQueryComplexity.Matching m n) → MatchingQueryComplexity.Action m n"
+        }
+      ],
+      "kind": "inductive",
+      "name": "MatchingQueryComplexity.Action",
+      "type": "MatchingQueryComplexity.Model → ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.DetStrategy",
+      "type": "MatchingQueryComplexity.Model → ℕ → Type",
+      "value": "fun (m : MatchingQueryComplexity.Model) (n : ℕ) => List Bool → MatchingQueryComplexity.Action m n"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.Matching",
+      "type": "MatchingQueryComplexity.Model → ℕ → Type",
+      "value": "fun (m : MatchingQueryComplexity.Model) (n : ℕ) =>\n  { f : Fin (2 * n) → Fin (2 * n) //\n    (∀ (x : Fin (2 * n)), f (f x) = x) ∧ ∀ (x : Fin (2 * n)), MatchingQueryComplexity.allowedPair m x (f x) = true }"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "MatchingQueryComplexity.Model.knownSides",
+          "type": "MatchingQueryComplexity.Model"
+        },
+        {
+          "arguments": [],
+          "name": "MatchingQueryComplexity.Model.unrestricted",
+          "type": "MatchingQueryComplexity.Model"
+        }
+      ],
+      "kind": "inductive",
+      "name": "MatchingQueryComplexity.Model",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.Model.c",
+      "type": "MatchingQueryComplexity.Model → ℕ",
+      "value": "fun (x : MatchingQueryComplexity.Model) =>\n  match x with\n  | MatchingQueryComplexity.Model.knownSides => 1\n  | MatchingQueryComplexity.Model.unrestricted => 2"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "Coin",
+              "type": "Type"
+            },
+            {
+              "binder": "inst_implicit",
+              "name": "meas",
+              "type": "MeasurableSpace Coin"
+            },
+            {
+              "binder": "explicit",
+              "name": "μ",
+              "type": "MeasureTheory.Measure Coin"
+            },
+            {
+              "binder": "inst_implicit",
+              "name": "prob",
+              "type": "MeasureTheory.IsProbabilityMeasure μ"
+            },
+            {
+              "binder": "explicit",
+              "name": "strat",
+              "type": "Coin → MatchingQueryComplexity.DetStrategy m n"
+            },
+            {
+              "binder": "explicit",
+              "name": "measurable_action",
+              "type": "∀ (h : List Bool) (a : MatchingQueryComplexity.Action m n), MeasurableSet {ω : Coin | strat ω h = a}"
+            }
+          ],
+          "name": "MatchingQueryComplexity.RandStrategy.mk",
+          "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} →\n    (Coin : Type) →\n      [meas : MeasurableSpace Coin] →\n        (μ : MeasureTheory.Measure Coin) →\n          [prob : MeasureTheory.IsProbabilityMeasure μ] →\n            (strat : Coin → MatchingQueryComplexity.DetStrategy m n) →\n              (∀ (h : List Bool) (a : MatchingQueryComplexity.Action m n), MeasurableSet {ω : Coin | strat ω h = a}) →\n                MatchingQueryComplexity.RandStrategy m n"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "Coin",
+          "projection": "MatchingQueryComplexity.RandStrategy.Coin",
+          "type": "Type"
+        },
+        {
+          "binder": "inst_implicit",
+          "name": "meas",
+          "projection": "MatchingQueryComplexity.RandStrategy.meas",
+          "type": "MeasurableSpace Coin"
+        },
+        {
+          "binder": "explicit",
+          "name": "μ",
+          "projection": "MatchingQueryComplexity.RandStrategy.μ",
+          "type": "MeasureTheory.Measure Coin"
+        },
+        {
+          "binder": "inst_implicit",
+          "name": "prob",
+          "projection": "MatchingQueryComplexity.RandStrategy.prob",
+          "type": "MeasureTheory.IsProbabilityMeasure μ"
+        },
+        {
+          "binder": "explicit",
+          "name": "strat",
+          "projection": "MatchingQueryComplexity.RandStrategy.strat",
+          "type": "Coin → MatchingQueryComplexity.DetStrategy m n"
+        },
+        {
+          "binder": "explicit",
+          "name": "measurable_action",
+          "projection": "MatchingQueryComplexity.RandStrategy.measurable_action",
+          "type": "∀ (h : List Bool) (a : MatchingQueryComplexity.Action m n), MeasurableSet {ω : Coin | strat ω h = a}"
+        }
+      ],
+      "kind": "structure",
+      "name": "MatchingQueryComplexity.RandStrategy",
+      "type": "MatchingQueryComplexity.Model → ℕ → Type 1"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "hist",
+              "type": "List Bool"
+            }
+          ],
+          "name": "MatchingQueryComplexity.RunState.running",
+          "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → List Bool → MatchingQueryComplexity.RunState m n"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "steps",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "hist",
+              "type": "List Bool"
+            },
+            {
+              "binder": "explicit",
+              "name": "out",
+              "type": "Option (MatchingQueryComplexity.Matching m n)"
+            }
+          ],
+          "name": "MatchingQueryComplexity.RunState.halted",
+          "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → ℕ → List Bool → Option (MatchingQueryComplexity.Matching m n) → MatchingQueryComplexity.RunState m n"
+        }
+      ],
+      "kind": "inductive",
+      "name": "MatchingQueryComplexity.RunState",
+      "type": "MatchingQueryComplexity.Model → ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.allowedPair",
+      "type": "MatchingQueryComplexity.Model → {n : ℕ} → Fin (2 * n) → Fin (2 * n) → Bool",
+      "value": "fun (m : MatchingQueryComplexity.Model) {n : ℕ} (x y : Fin (2 * n)) =>\n  match m with\n  | MatchingQueryComplexity.Model.knownSides => decide (↑x < n) != decide (↑y < n)\n  | MatchingQueryComplexity.Model.unrestricted => decide (x ≠ y)",
+      "value_typed": "fun (m : MatchingQueryComplexity.Model) {n : ℕ} (x y : Fin (2 * n)) =>\n  match m with\n  | MatchingQueryComplexity.Model.knownSides => decide ((↑x : ℕ) < n) != decide ((↑y : ℕ) < n)\n  | MatchingQueryComplexity.Model.unrestricted => decide (x ≠ y)"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.clearProbOn",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → MatchingQueryComplexity.Matching m n → ℝ",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  (R.μ {ω : R.Coin | MatchingQueryComplexity.detCleared (R.strat ω) M}).toReal",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ((R.μ : Set R.Coin → ENNReal) {ω : R.Coin | MatchingQueryComplexity.detCleared (R.strat ω) M}).toReal"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.detCleared",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.DetStrategy m n → MatchingQueryComplexity.Matching m n → Prop",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ∀ (x : Fin (2 * n)),\n    ∃ (j : ℕ) (q : Fin (2 * n) × Fin (2 * n)),\n      MatchingQueryComplexity.detQueryAt S M j = some q ∧ (q.1 = x ∧ q.2 = ↑M x ∨ q.1 = ↑M x ∧ q.2 = x)",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ∀ (x : Fin (2 * n)),\n    ∃ (j : ℕ) (q : Fin (2 * n) × Fin (2 * n)),\n      MatchingQueryComplexity.detQueryAt S M j = some q ∧\n        (q.1 = x ∧ q.2 = (↑M : Fin (2 * n) → Fin (2 * n)) x ∨ q.1 = (↑M : Fin (2 * n) → Fin (2 * n)) x ∧ q.2 = x)"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.detCost",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.DetStrategy m n → MatchingQueryComplexity.Matching m n → ENNReal",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ∑' (j : ℕ), if (MatchingQueryComplexity.detQueryAt S M j).isSome = true then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.detQueryAt",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} →\n    MatchingQueryComplexity.DetStrategy m n →\n      MatchingQueryComplexity.Matching m n → ℕ → Option (Fin (2 * n) × Fin (2 * n))",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) (j : ℕ) =>\n  match MatchingQueryComplexity.detRun S M j with\n  | MatchingQueryComplexity.RunState.halted steps hist out => none\n  | MatchingQueryComplexity.RunState.running h =>\n    match S h with\n    | MatchingQueryComplexity.Action.halt out => none\n    | MatchingQueryComplexity.Action.query x y => some (x, y)"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.detReconstructs",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.DetStrategy m n → MatchingQueryComplexity.Matching m n → Prop",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ∃ (k : ℕ) (s : ℕ) (h : List Bool),\n    MatchingQueryComplexity.detRun S M k = MatchingQueryComplexity.RunState.halted s h (some M)"
+    },
+    {
+      "equations": [
+        {
+          "name": "MatchingQueryComplexity.detRun.eq_1",
+          "statement": "∀ {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n) (M : MatchingQueryComplexity.Matching m n),\n  MatchingQueryComplexity.detRun S M 0 =\n    match S [] with\n    | MatchingQueryComplexity.Action.halt out => MatchingQueryComplexity.RunState.halted 0 [] out\n    | MatchingQueryComplexity.Action.query x y => MatchingQueryComplexity.RunState.running []"
+        },
+        {
+          "name": "MatchingQueryComplexity.detRun.eq_2",
+          "statement": "∀ {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n) (M : MatchingQueryComplexity.Matching m n) (k : ℕ),\n  MatchingQueryComplexity.detRun S M k.succ =\n    match MatchingQueryComplexity.detRun S M k with\n    | MatchingQueryComplexity.RunState.halted s h out => MatchingQueryComplexity.RunState.halted s h out\n    | MatchingQueryComplexity.RunState.running h =>\n      match S h with\n      | MatchingQueryComplexity.Action.halt out => MatchingQueryComplexity.RunState.halted k h out\n      | MatchingQueryComplexity.Action.query x y =>\n        have h' := h ++ [MatchingQueryComplexity.edgeAnswer M x y];\n        match S h' with\n        | MatchingQueryComplexity.Action.halt out => MatchingQueryComplexity.RunState.halted (k + 1) h' out\n        | MatchingQueryComplexity.Action.query x y => MatchingQueryComplexity.RunState.running h'"
+        }
+      ],
+      "kind": "def",
+      "name": "MatchingQueryComplexity.detRun",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} →\n    MatchingQueryComplexity.DetStrategy m n →\n      MatchingQueryComplexity.Matching m n → ℕ → MatchingQueryComplexity.RunState m n",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (S : MatchingQueryComplexity.DetStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) (x : ℕ) =>\n  Nat.brecOn x (MatchingQueryComplexity.detRun._f S M)"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.edgeAnswer",
+      "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → MatchingQueryComplexity.Matching m n → Fin (2 * n) → Fin (2 * n) → Bool",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (M : MatchingQueryComplexity.Matching m n) (x y : Fin (2 * n)) =>\n  decide (↑M x = y)",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (M : MatchingQueryComplexity.Matching m n) (x y : Fin (2 * n)) =>\n  decide ((↑M : Fin (2 * n) → Fin (2 * n)) x = y)"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.exceedProbOn",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → MatchingQueryComplexity.Matching m n → ℝ → ℝ",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) (x : ℝ) =>\n  (R.μ {ω : R.Coin | ENNReal.ofReal x < MatchingQueryComplexity.detCost (R.strat ω) M}).toReal",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) (x : ℝ) =>\n  ((R.μ : Set R.Coin → ENNReal) {ω : R.Coin | ENNReal.ofReal x < MatchingQueryComplexity.detCost (R.strat ω) M}).toReal"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.expectedCostOn",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → MatchingQueryComplexity.Matching m n → ENNReal",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ∫⁻ (ω : R.Coin), MatchingQueryComplexity.detCost (R.strat ω) M ∂R.μ"
+    },
+    {
+      "kind": "def",
+      "name": "MatchingQueryComplexity.reconstructProbOn",
+      "type": "{m : MatchingQueryComplexity.Model} →\n  {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → MatchingQueryComplexity.Matching m n → ℝ",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  (R.μ {ω : R.Coin | MatchingQueryComplexity.detReconstructs (R.strat ω) M}).toReal",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n)\n    (M : MatchingQueryComplexity.Matching m n) =>\n  ((R.μ : Set R.Coin → ENNReal) {ω : R.Coin | MatchingQueryComplexity.detReconstructs (R.strat ω) M}).toReal"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "MatchingQueryComplexity.uniformClearProb",
+      "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → ℝ",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.clearProbOn R M) /\n    ↑(Fintype.card (MatchingQueryComplexity.Matching m n))",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.clearProbOn R M) /\n    (↑(Fintype.card (MatchingQueryComplexity.Matching m n)) : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal"
+      ],
+      "kind": "def",
+      "name": "MatchingQueryComplexity.uniformExpectedCost",
+      "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → ENNReal",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.expectedCostOn R M) /\n    ↑(Fintype.card (MatchingQueryComplexity.Matching m n))",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.expectedCostOn R M) /\n    (↑(Fintype.card (MatchingQueryComplexity.Matching m n)) : ENNReal)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "MatchingQueryComplexity.uniformReconstructProb",
+      "type": "{m : MatchingQueryComplexity.Model} → {n : ℕ} → MatchingQueryComplexity.RandStrategy m n → ℝ",
+      "value": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.reconstructProbOn R M) /\n    ↑(Fintype.card (MatchingQueryComplexity.Matching m n))",
+      "value_typed": "fun {m : MatchingQueryComplexity.Model} {n : ℕ} (R : MatchingQueryComplexity.RandStrategy m n) =>\n  (∑ M : MatchingQueryComplexity.Matching m n, MatchingQueryComplexity.reconstructProbOn R M) /\n    (↑(Fintype.card (MatchingQueryComplexity.Matching m n)) : ℝ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "MatchingQueryComplexity.AVal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearProbOn",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearing_lower_tail",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.clearing_upper_bound_exists",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.detCost",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.exceedProbOn",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.kVal",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.reconstructProbOn",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformClearProb",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformExpectedCost",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.uniformReconstructProb",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "MatchingQueryComplexity.clearing_expected_cost_lower_bound",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), ENNReal.ofReal (MatchingQueryComplexity.uniformClearProb R * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.uniformExpectedCost R",
+      "statement_sha256": "d68f5b31dd6b99fe9eface3bf85fec33d1095a3215bba1a4018d4bc22bfd65e5"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.clearing_lower_tail",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → ↑t < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformClearProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - ↑t) ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n))",
+      "statement_sha256": "237412e8c06fdccd56a2f58c172e49ab884b3f5a403e2df9444d46c2b2eb0d4d",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ (↑t : ENNReal)) → (↑t : ℝ) < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformClearProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - (↑t : ℝ)) ^ 2 / (2 * (↑n : ℝ) * MatchingQueryComplexity.AVal m n))"
+    },
+    {
+      "name": "MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → (∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) → ∃ (M : MatchingQueryComplexity.Matching m n), ENNReal.ofReal (MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.expectedCostOn R M) ∧ ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (MatchingQueryComplexity.AVal m n)",
+      "statement_sha256": "9678e3b006edb4c51bc4d0e38b9569d148a34f90e2c6d37f17d2c081464fbbb2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.clearing_upper_bound_exists",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.reconstructProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n) (u : ℝ), 0 ≤ u → MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n)) ∧ MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * ↑n * (MatchingQueryComplexity.AVal m n + u)))",
+      "statement_sha256": "961d29d82e67a2a4a600b735122368e77f2ac57cd5b97bdb02521ece2c1323a3",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.clearProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.reconstructProbOn R M = 1) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n) (u : ℝ), 0 ≤ u → MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * (↑n : ℝ) * MatchingQueryComplexity.AVal m n)) ∧ MatchingQueryComplexity.exceedProbOn R M (MatchingQueryComplexity.AVal m n + u) ≤ Real.exp (-u ^ 2 / (2 * (↑n : ℝ) * (MatchingQueryComplexity.AVal m n + u)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.exponential_decay_below_threshold",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (ε : ℝ), 0 < ε → ε < 1 → ∃ (α : ℝ) (N₀ : ℕ), 0 < α ∧ 1 ≤ N₀ ∧ ∀ (n t : ℕ), N₀ ≤ n → ↑t ≤ (1 - ε) * (↑m.c * ↑n ^ 2 / 4) → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-α * ↑n)",
+      "statement_sha256": "81044c9a5af9a1009d9d1ce34146242f7cc2864a113f783b190d4799f6d37579",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (ε : ℝ), 0 < ε → ε < 1 → ∃ (α : ℝ) (N₀ : ℕ), 0 < α ∧ 1 ≤ N₀ ∧ ∀ (n t : ℕ), N₀ ≤ n → (↑t : ℝ) ≤ (1 - ε) * ((↑m.c : ℝ) * (↑n : ℝ) ^ 2 / 4) → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ (↑t : ENNReal)) → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-α * (↑n : ℝ))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal"
+      ],
+      "name": "MatchingQueryComplexity.reconstruction_expected_cost_lower_bound",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), ENNReal.ofReal (MatchingQueryComplexity.uniformReconstructProb R * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.uniformExpectedCost R + ↑n",
+      "statement_sha256": "dedd1dbc009f93e643190858109e133816c487b5b74b3177a8a29716791b6e04",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (n : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), ENNReal.ofReal (MatchingQueryComplexity.uniformReconstructProb R * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.uniformExpectedCost R + (↑n : ENNReal)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.reconstruction_lower_tail",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → ↑t + ↑n < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - ↑t - ↑n) ^ 2 / (2 * ↑n * MatchingQueryComplexity.AVal m n))",
+      "statement_sha256": "8b65378c12caac7ea254d4c1739ceb11baa213144c3da3390a824d8ab5ffd1b7",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (n t : ℕ), 1 ≤ n → ∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ (↑t : ENNReal)) → (↑t : ℝ) + (↑n : ℝ) < MatchingQueryComplexity.AVal m n → MatchingQueryComplexity.uniformReconstructProb R ≤ Real.exp (-(MatchingQueryComplexity.AVal m n - (↑t : ℝ) - (↑n : ℝ)) ^ 2 / (2 * (↑n : ℝ) * MatchingQueryComplexity.AVal m n))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.worst_case_query_cap_window",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 < s → s < 1 → ∃ (C : ℝ), 0 < C ∧ ∀ (n : ℕ), 1 ≤ n → (∀ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) → (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → ↑m.c * ↑n ^ 2 / 4 - C * ↑n ^ (3 / 2) ≤ ↑t) ∧ ∃ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ ↑t) ∧ ↑t ≤ ↑m.c * ↑n ^ 2 / 4 + C * ↑n ^ (3 / 2) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.clearProbOn R M",
+      "statement_sha256": "1ac8322bd4ce50ee47e3fdfbbe4e8cb9daa6eb7e895f9970158694cef8cb6d88",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 < s → s < 1 → ∃ (C : ℝ), 0 < C ∧ ∀ (n : ℕ), 1 ≤ n → (∀ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ (↑t : ENNReal)) → (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → (↑m.c : ℝ) * (↑n : ℝ) ^ 2 / 4 - C * (↑n : ℝ) ^ (3 / 2) ≤ (↑t : ℝ)) ∧ ∃ (t : ℕ) (R : MatchingQueryComplexity.RandStrategy m n), (∀ (ω : R.Coin) (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.detCost (R.strat ω) M ≤ (↑t : ENNReal)) ∧ (↑t : ℝ) ≤ (↑m.c : ℝ) * (↑n : ℝ) ^ 2 / 4 + C * (↑n : ℝ) ^ (3 / 2) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.clearProbOn R M"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
+      "statement": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 ≤ s → s ≤ 1 → ∀ (n : ℕ), 1 ≤ n → (∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → ∃ (M : MatchingQueryComplexity.Matching m n), ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.expectedCostOn R M + ↑n ∧ ENNReal.ofReal (s * (↑m.c * ↑n ^ 2 / 4)) ≤ MatchingQueryComplexity.expectedCostOn R M + ↑n) ∧ ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M ≤ ENNReal.ofReal (s * (↑m.c * ↑n ^ 2 / 4) + ↑n)",
+      "statement_sha256": "df89d2ba38f28770ff870966242745f4dc1eac92033ce75cdf2aa919a801f501",
+      "statement_typed": "∀ (m : MatchingQueryComplexity.Model) (s : ℝ), 0 ≤ s → s ≤ 1 → ∀ (n : ℕ), 1 ≤ n → (∀ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) → ∃ (M : MatchingQueryComplexity.Matching m n), ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n) ≤ MatchingQueryComplexity.expectedCostOn R M + (↑n : ENNReal) ∧ ENNReal.ofReal (s * ((↑m.c : ℝ) * (↑n : ℝ) ^ 2 / 4)) ≤ MatchingQueryComplexity.expectedCostOn R M + (↑n : ENNReal)) ∧ ∃ (R : MatchingQueryComplexity.RandStrategy m n), (∀ (M : MatchingQueryComplexity.Matching m n), s ≤ MatchingQueryComplexity.reconstructProbOn R M) ∧ (∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M = ENNReal.ofReal (s * MatchingQueryComplexity.AVal m n)) ∧ ∀ (M : MatchingQueryComplexity.Matching m n), MatchingQueryComplexity.expectedCostOn R M ≤ ENNReal.ofReal (s * ((↑m.c : ℝ) * (↑n : ℝ) ^ 2 / 4) + (↑n : ℝ))"
+    }
+  ]
+}
