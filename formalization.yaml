@@ -18,12 +18,12 @@ sources:
   - title: "Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstruction"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse"
+    id: "https://doi.org/10.5281/zenodo.25418613"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse"
+    location: "https://doi.org/10.5281/zenodo.25418613"
     relationship: other
     author_endorsement: participated
-    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse."
   - title: "Complexity of learning matchings and half graphs via edge queries"
     authors:
       - "Nikhil S. Mande"
