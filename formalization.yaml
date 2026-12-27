@@ -109,6 +109,16 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:2608.02176v1 (Abstract and Section 2 read directly). Studies randomized constant-round tradeoffs for learning hidden partitions under PAIR queries."
+  - title: "Tight query complexity bounds for learning graph partitions"
+    authors:
+      - "Xizhi Liu"
+      - "Sayan Mukherjee"
+    id: "arXiv:2112.07897"
+    type: paper
+    location: "https://arxiv.org/abs/2112.07897"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
