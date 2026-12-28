@@ -10,7 +10,7 @@ For `n >= 1`, consider identifying a uniformly hidden perfect matching `M` on `2
 
 The `Theta(n^2)` randomized query-complexity order is **prior work**:
 - N. S. Mande, S. Sanyal, and V. Zamaraev, *Complexity of learning matchings and half graphs via edge queries*, [arXiv:2507.03151v2](https://arxiv.org/abs/2507.03151) (Theorem 1.1 and Section 3.2), proved `R(M_n) = Theta(n^2)` in the known-sides (given-bipartition) model; the same `Theta(n^2)` order transfers immediately to unrestricted pairings by running on the bipartite subfamily (answering same-side queries negatively) and using the `binom(2n, 2)` trivial upper bound.
-- A. Chakrabarti and Yining Chen, *Time-Space Tradeoffs for the Memory Game*, [arXiv:1712.01330v2](https://arxiv.org/abs/1712.01330) (Theorem 2 and Section 5), proved the deterministic `Omega(n^2)` bound for equality-only MEMORY queries and conjectured its randomized extension.
+- A. Chakrabarti and Yining Chen, *Time-Space Tradeoffs for the Memory Game*, [arXiv:1712.01330v2](https://arxiv.org/abs/1712.01330) (Theorem 2 and Section 5), proved the deterministic `Omega(n^2)` bound for equality-only MEMORY queries and conjectured that every randomized strategy with such queries needs `Omega(n^2)` of them up to polylogarithmic factors (printed there with a tilde over the `Omega`), that is, that Theorem 2 extends to the randomized case.
 - O. Marchal, *Locks and keys: How fast can you open several locks with too many keys?*, [arXiv:1509.00844v1](https://arxiv.org/abs/1509.00844) (Section 3, Eqs. (3.2) and (3.5), Section 7), analyzed the one-lock-at-a-time greedy strategy for `N = n` locks and keys (our `c = 1` clearing model), computed its exact mean `n(n+3)/4` and variance `n(2n+5)(n-1)/72`, and asked whether such strategies minimize expected trials (settled for `N = n` by `clearing_optimal_worst_input_expected_cost` with `c = 1`).
 
 Related equivalence-class sorting and same-cluster partition-learning background (where unrestricted hidden matchings correspond to class size `2`):
@@ -56,8 +56,8 @@ lake build
 lake env lean MatchingQueryComplexity/Verify.lean
 ```
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
-
 ## Prior Work and Antecedents
 
 - Xizhi Liu, Sayan Mukherjee, "Tight query complexity bounds for learning graph partitions" ([arXiv:2112.07897](https://arxiv.org/abs/2112.07897)).
+
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.

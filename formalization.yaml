@@ -19,9 +19,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25418613"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25418613"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: "Companion archive page. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/matching-query-complexity-sharp-constants-converse."
   - title: "Complexity of learning matchings and half graphs via edge queries"
@@ -44,7 +44,7 @@ sources:
     location: "https://arxiv.org/abs/1712.01330"
     relationship: background
     author_endorsement: n/a
-    note: "arXiv:1712.01330v2 (Theorem 2 and Section 5 read directly). Establishes the deterministic Omega(n^2) bound and poses the randomized equality-query conjecture."
+    note: "arXiv:1712.01330v2 (Theorem 2 and Section 5 read directly). Establishes the deterministic Omega(n^2) bound and conjectures a randomized bound of the same order up to polylogarithmic factors, that is, that Theorem 2 extends to the randomized case."
   - title: "Locks and keys: How fast can you open several locks with too many keys?"
     authors:
       - "Olivier Marchal"
