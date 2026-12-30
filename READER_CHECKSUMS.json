@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "Challenge.lean",
@@ -312,36 +312,53 @@
       ]
     },
     {
+      "path": "MatchingQueryComplexity/Verify.lean",
+      "source_sha256": "c18d8976b4df586200f286188cf36d28a7156765661272a92d5b344b5ae8ef36",
+      "source_lines": 182,
+      "reader_sha256": "c18d8976b4df586200f286188cf36d28a7156765661272a92d5b344b5ae8ef36",
+      "reader_lines": 182,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "706b29e821c6ee871734ef4d32838be1b9f05ff8acf6b85a71abd49bdec38270",
+      "dossier_code_sha256": "f0e2e713818cd3b24dcb7c6ecafd1f23b7adc694b79e48df73a2acc827ac576c",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "MatchingQueryComplexity/fidelity.json",
-      "source_sha256": "eb21bd88903ed0ab9e02b49498e584c41706d83a09ca686038cd483495813158",
-      "source_lines": 449,
-      "reader_sha256": "e98b0f245d701316cc17208b187a95ced63d4e17871ea1ca7f689bece0b352c3",
-      "reader_lines": 437,
+      "source_sha256": "8e951c4d5ffb5d712182e22953c9d1b857748d42abd96e3d63eeed0d66f48fcd",
+      "source_lines": 507,
+      "reader_sha256": "57f0dfec2bab4940ae3dbcfe721f6bf9a25f7a3c5c2063f2d7ed77728d3db16a",
+      "reader_lines": 490,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "MatchingQueryComplexity/receipt.json",
-      "source_sha256": "6c0e02cc52e4deb5cf24523c79d707dcdfea865588aa2b5ebb63bfe226e51a13",
-      "source_lines": 3197,
-      "reader_sha256": "6b4de926dd8bbfa30859fbcdb91a9b0e0cf354ac482fdd1687b757ed6bfccbb8",
-      "reader_lines": 2871,
+      "source_sha256": "399fa18c3f54cecf1822aa7cd7c5730f563cd8909481c0de87d5141c7a28a0d3",
+      "source_lines": 3246,
+      "reader_sha256": "5f650146f53d753b45ca2b30459f50b6cee2a1930edcf1cbc5e714c21d103425",
+      "reader_lines": 2872,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "e8120b1d3bfaef824f4664504d6a5ab85379aafe50ef1f7054e3b0eb142ae86c",
+      "source_sha256": "e283705743a79d658bb485d8ab6cf41706952a1937ae177d9cf09c1df5c02a54",
       "source_lines": 61,
-      "reader_sha256": "8e18c73150f1af4a86653acf89926c60b2f005d533d570c1b1566ea3703d620d",
+      "reader_sha256": "94e950fa6a9f01907e495778a9fa8612ad6260231c918b5e2105985bfd9f33ed",
       "reader_lines": 63,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c9794dfcc9bab751917cc28bf629c8eabf28754d4d930a88e5d25a48f51416cf",
+      "source_sha256": "7c68dab8f77d9c99d93eeac8c28ee7ef9612bee33fe6ac407eff7a32a213d4f3",
       "source_lines": 174,
-      "reader_sha256": "32c0b914555f28c5479499bd2158c1ccf36fa92839fe42813c317dd18ab1a38c",
+      "reader_sha256": "9de73ee9cdf14074d2d8d6834b6e946c646b68c64586761db91cc25c841f94dc",
       "reader_lines": 174,
-      "summary": "standalone reader metadata export"
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     },
     {
       "path": "lake-manifest.json",

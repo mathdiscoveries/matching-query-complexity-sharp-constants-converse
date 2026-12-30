@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstruction"
+title: "Sharp Constants, $O(n^{3/2})$ Window, and Strong Converse for Randomized Matching Reconstruction"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

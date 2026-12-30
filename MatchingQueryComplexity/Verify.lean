@@ -10,7 +10,7 @@ public import MatchingQueryComplexity
 /-!
 # Axiom Verification (`MatchingQueryComplexity.Verify`)
 
-Audits all 157 public theorems and lemmas in `MatchingQueryComplexity` via `#print axioms`
+Audits each declaration explicitly listed below, 157 in all, via `#print axioms`
 (including all 9 compared theorems declared in `Challenge.lean` and `comparator.json`).
 -/
 
