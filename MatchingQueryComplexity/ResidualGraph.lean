@@ -25,9 +25,10 @@ Formalizes the combinatorial core of the lower bound:
    unqueried edges, and removing vertices only on positive queries).
 3. The 4-cycle switching injection (`switch_inequality`): for every fresh allowed edge
    `(x, y)` in a well-formed residual graph, `hits * (k_r - D) ≤ feasible`.
-4. The potential `F = A_r - d / 2`, truncated drop `X = max(0, F_old - F_new) ∈ [0, n]`,
-   one-step drift bound `∑_{M ∈ C} X(M) ≤ |C|`, and one-step conditional MGF bound
-   `∑_{M ∈ C} exp(l X(M) / n) ≤ |C| exp((e^l - 1) / n)`.
+4. The potential `F = A_r - d / 2` and, for well-formed residual states with feasible set
+   `C`, the truncated drop `X = max(0, F_old - F_new)` (in `[0, n]` for `n ≥ 1`), one-step
+   drift bound `∑_{M ∈ C} X(M) ≤ |C|`, and, for `n ≥ 1` and `l ≥ 0`, one-step conditional
+   MGF bound `∑_{M ∈ C} exp(l X(M) / n) ≤ |C| exp((e^l - 1) / n)`.
 -/
 
 @[expose] public section
@@ -411,7 +412,8 @@ lemma ResState.WF.redundant_answer_const {m : Model} {n : ℕ} {st : ResState m 
   · have hmate : M₁.1 x = M₂.1 x := hwf.inactive_mate_eq hM₁ hM₂ hx
     simp [edgeAnswer, hmate]
 
-/-- Exact characterization of feasible matchings after one query-answer step. -/
+/-- Forward half of the one-step update: the answer that `M` itself gives keeps `M` consistent.
+For fresh queries `ResState.WF.consistent_of_step` gives the converse. -/
 lemma ResState.WF.consistent_step_iff {m : Model} {n : ℕ} {st : ResState m n} (_hwf : st.WF)
     {x y : Fin (2 * n)} {ans : Bool} {M : Matching m n}
     (hstep : st.consistent M ∧ edgeAnswer M x y = ans) :
@@ -497,7 +499,8 @@ lemma ResState.WF.consistent_of_step {m : Model} {n : ℕ} {st : ResState m n} (
 
 /-! ## 4. Active Mate Counts and the 4-Cycle Switching Injection -/
 
-/-- Number of active potential mates of `x` in any nonempty well-formed residual graph. -/
+/-- Count of allowed active mates of an active vertex, before deleted edges are excluded. The
+proof uses the consistent matching `M` to balance the two sides in the known-sides model. -/
 lemma ResState.WF.active_mates_card {m : Model} {n : ℕ} {st : ResState m n} (hwf : st.WF)
     {M : Matching m n} (hM : st.consistent M) {x : Fin (2 * n)} (hx : x ∈ st.active) :
     (st.active.filter (fun z => allowedPair m x z = true)).card =
@@ -1001,7 +1004,7 @@ lemma potential_diff_hit {m : Model} {n : ℕ} (st : ResState m n) (hwf : st.WF)
       (AVal m (st.active.card / 2 - 1) - (delRest.card : ℝ) / 2) = _
   linarith [AVal_sub_pred m hrpos, hdelR]
 
-/-- Single-step truncated drop is bounded in `[0, n]`. -/
+/-- Upper half of the range `[0, n]` of the truncated drop; `stepDrop_nonneg` is the lower half. -/
 lemma stepDrop_le_n {m : Model} {n : ℕ} (hn : 1 ≤ n) (st : ResState m n) (hwf : st.WF)
     (x y : Fin (2 * n)) (ans : Bool) : stepDrop st x y ans ≤ (n : ℝ) := by
   have hn1 : (1 : ℝ) ≤ (n : ℝ) := by exact_mod_cast hn

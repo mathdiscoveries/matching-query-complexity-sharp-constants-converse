@@ -25,9 +25,11 @@ and proves:
 2. Its exact expected query cost on every input matching `M` is `A_n`.
 3. Its query cost on every input matching `M` satisfies the sub-Gaussian upper tail
    `Pr[cost > A_n + u] ≤ exp(-u^2 / (2 n A_n)) ≤ exp(-u^2 / (2 n (A_n + u)))`
-   for every `u ≥ 0`.
-4. Also provides `discreteMeasure`, `truncateRand`, and `mixedStrategy` for the
-   transition-window and expected-cost tradeoff corollaries.
+   for `n ≥ 1` and every `u ≥ 0`.
+
+Also constructs `truncatedGreedyStrategy` (from `truncateDet`) and `mixedStrategy` for the
+transition-window and expected-cost tradeoff corollaries, and `discreteMeasure` for the laws
+of the coins.
 -/
 
 @[expose] public section
@@ -39,8 +41,8 @@ open MeasureTheory
 
 /-! ## 1. Finite Discrete Probability Measures -/
 
-/-- Discrete probability measure on a finite type `α` with discrete σ-algebra `⊤`
-and point masses `w : α → ℝ≥0∞`. -/
+/-- Sum of point masses `w : α → ℝ≥0∞` on a type `α` with discrete σ-algebra `⊤`. For finite
+`α` and weights of sum `1` it is a probability measure (`discreteMeasure_isProbability`). -/
 noncomputable def discreteMeasure {α : Type*} (w : α → ENNReal) : @Measure α ⊤ :=
   letI : MeasurableSpace α := ⊤
   Measure.sum (fun a => w a • Measure.dirac a)
@@ -491,7 +493,8 @@ lemma buildMatching_cumPairs_n {m : Model} {n : ℕ} (M : Matching m n) :
   have hM : (∀ x, M.1 (M.1 x) = x) ∧ ∀ x, allowedPair m x (M.1 x) = true := M.2
   rw [hlookup, dif_pos hM]
 
-/-- Complete stage-by-stage trace of `greedyDet ω` on any fixed matching `M`. -/
+/-- Final halt of `greedyDet ω` on any fixed matching `M`, and its successful query in each
+stage. The full stage-by-stage trace is an induction inside the proof. -/
 theorem greedyDet_trace {m : Model} {n : ℕ} (M : Matching m n) (ω : GreedyCoin m n) :
     detRun (greedyDet ω) M (cumQueries M ω n) =
       .halted (cumQueries M ω n) (cumHist M ω n) (some M) ∧
@@ -1154,8 +1157,8 @@ lemma truncatedGreedyStrategy_success_ge (m : Model) (n t : ℕ) (M : Matching m
     unfold clearProbOn truncatedGreedyStrategy
     exact ENNReal.toReal_mono (measure_ne_top (greedyMeasure m n) _) (measure_mono hE_compl.2)
 
-/-- Mixed strategy running `greedyStrategy m n` with probability `s ∈ [0, 1]` and
-halting immediately (`0` queries) with probability `1 - s`. -/
+/-- Point masses of the coins of `mixedStrategy`, for `s ∈ [0, 1]`: `none` (halt immediately,
+`0` queries) has mass `1 - s`, and the coins of `greedyStrategy m n` share mass `s` equally. -/
 noncomputable def mixedWeight (m : Model) (n : ℕ) (s : ℝ) : Option (GreedyCoin m n) → ENNReal
   | none => ENNReal.ofReal (1 - s)
   | some _ => ENNReal.ofReal s * (Fintype.card (GreedyCoin m n) : ENNReal)⁻¹

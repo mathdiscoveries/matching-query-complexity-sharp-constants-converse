@@ -175,7 +175,8 @@ noncomputable def uniformExpectedCost {m : Model} {n : ℕ}
     (R : RandStrategy m n) : ENNReal :=
   (∑ M : Matching m n, expectedCostOn R M) / (Fintype.card (Matching m n) : ENNReal)
 
-/-- Upper-tail exceedance probability `Pr[cost(R, M) > x]` on a fixed matching `M`. -/
+/-- On a fixed matching `M`, the probability that cost strictly exceeds `max x 0`.
+For `x ≥ 0` this is `Pr[cost(R, M) > x]`. -/
 noncomputable def exceedProbOn {m : Model} {n : ℕ}
     (R : RandStrategy m n) (M : Matching m n) (x : ℝ) : ℝ :=
   (R.μ {ω | ENNReal.ofReal x < detCost (R.strat ω) M}).toReal

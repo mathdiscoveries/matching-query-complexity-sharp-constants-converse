@@ -25,9 +25,10 @@ import Mathlib.Tactic.Ring
 
 Self-contained elementary proofs of the algebraic identities for `k_r` and `A_r`,
 the exponential chord inequality on `[0, 1]`, the lower-tail rate bound
-`-log v - 1 + v ≥ (1 - v)^2 / 2`, the symmetric hyperbolic-cosine sub-Gaussian
-bound `(e^x + e^{-x}) / 2 ≤ e^{x^2 / 2}`, the uniform MGF bound, and the
-asymptotic `O(n^{3/2})` transition-window arithmetic inequalities.
+`-log v - 1 + v ≥ (1 - v)^2 / 2` for `0 < v ≤ 1`, the symmetric hyperbolic-cosine
+sub-Gaussian bound `(e^x + e^{-x}) / 2 ≤ e^{x^2 / 2}`, the uniform MGF bound, and the
+bounds `c n^2 / 4 ≤ A_n ≤ c n^2 / 4 + n` and, for `n ≥ 1`, `2 n A_n ≤ 2 n^3`, from which
+`Corollaries.lean` derives the `O(n^{3/2})` transition window.
 -/
 
 @[expose] public section

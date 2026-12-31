@@ -11,10 +11,11 @@ public import MatchingQueryComplexity
 # Axiom Verification (`MatchingQueryComplexity.Verify`)
 
 Audits each declaration explicitly listed below, 157 in all, via `#print axioms`
-(including all 9 compared theorems declared in `Challenge.lean` and `comparator.json`).
+(including the nine proved library theorems corresponding to the `Challenge.lean`
+statements selected by `comparator.json`).
 -/
 
--- Compared headline theorems (`Challenge.lean` / `comparator.json`)
+-- Proved library theorems for the `Challenge.lean` statements selected by `comparator.json`
 #print axioms MatchingQueryComplexity.reconstruction_lower_tail
 #print axioms MatchingQueryComplexity.reconstruction_expected_cost_lower_bound
 #print axioms MatchingQueryComplexity.clearing_lower_tail

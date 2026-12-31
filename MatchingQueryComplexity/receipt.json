@@ -48,7 +48,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 218,
+      "line": 219,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.clearing_lower_tail",
       "snippet": "Real.exp (- (AVal m n - (t : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
@@ -63,7 +63,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 218,
+      "line": 219,
       "kind": "nat_truncating_sub",
       "declaration": "MatchingQueryComplexity.clearing_lower_tail",
       "snippet": "Real.exp (- (AVal m n - (t : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
@@ -74,7 +74,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 239,
+      "line": 240,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.clearing_upper_bound_exists",
       "snippet": "Real.exp (- u ^ 2 / (2 * (n : ℝ) * AVal m n)) ∧",
@@ -105,7 +105,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 187,
+      "line": 188,
       "kind": "junk_value_api",
       "declaration": "MatchingQueryComplexity.exceedProbOn",
       "api": ".toReal",
@@ -121,7 +121,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 284,
+      "line": 285,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
       "snippet": "(t : ℝ) ≤ (1 - ε) * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4) →",
@@ -136,7 +136,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 284,
+      "line": 285,
       "kind": "nat_truncating_sub",
       "declaration": "MatchingQueryComplexity.exponential_decay_below_threshold",
       "snippet": "(t : ℝ) ≤ (1 - ε) * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4) →",
@@ -177,7 +177,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 198,
+      "line": 199,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
       "snippet": "Real.exp (- (AVal m n - (t : ℝ) - (n : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
@@ -192,7 +192,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 198,
+      "line": 199,
       "kind": "nat_truncating_sub",
       "declaration": "MatchingQueryComplexity.reconstruction_lower_tail",
       "snippet": "Real.exp (- (AVal m n - (t : ℝ) - (n : ℝ)) ^ 2 / (2 * (n : ℝ) * AVal m n))",
@@ -248,7 +248,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 269,
+      "line": 270,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
       "snippet": "(m.c : ℝ) * (n : ℝ) ^ 2 / 4 - C * (n : ℝ) ^ (3 / 2 : ℝ) ≤ (t : ℝ)) ∧",
@@ -263,7 +263,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 269,
+      "line": 270,
       "kind": "nat_truncating_sub",
       "declaration": "MatchingQueryComplexity.worst_case_query_cap_window",
       "snippet": "(m.c : ℝ) * (n : ℝ) ^ 2 / 4 - C * (n : ℝ) ^ (3 / 2 : ℝ) ≤ (t : ℝ)) ∧",
@@ -274,7 +274,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 302,
+      "line": 303,
       "kind": "division_operator",
       "declaration": "MatchingQueryComplexity.worst_input_expected_cost_tradeoff",
       "snippet": "ENNReal.ofReal (s * ((m.c : ℝ) * (n : ℝ) ^ 2 / 4)) ≤",
@@ -309,27 +309,27 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "MatchingQueryComplexity/Sanity.lean",
   "source_files": 9,
-  "sources_sha256": "23e6520c4925bc7a585bfaf40d3459cc806d70e0cfae7dd054808df4efce2797",
+  "sources_sha256": "0d026a1d810aade8be5b2a54739b4ae0fa2e49e1e456a21c176f23502ebd79fb",
   "per_file_sha256": {
     "MatchingQueryComplexity.lean": "7a7204fdd8e16b2b3acac880de447bb50d07a11461e9c1001f4374ee5c6f4dfc",
-    "MatchingQueryComplexity/Analytics.lean": "aa4c35cbf26d0f1992764b2f3dcbd967b5789e0db0ea55f9a29e1fcc02c0acbc",
+    "MatchingQueryComplexity/Analytics.lean": "a9437129c570b8e4f256de82c2009c82547d1b69eebb5ab54191fe8cbf08b04f",
     "MatchingQueryComplexity/Corollaries.lean": "fdc0f7f695d3260814401b6e16c013dfb531f98549de47f2a2346feda66f0ac7",
-    "MatchingQueryComplexity/Defs.lean": "fb502ce4001f1762733f304c182d32f5986dccc981bc0d56804175e7600935f6",
+    "MatchingQueryComplexity/Defs.lean": "2ada114f92269eafe8a3586055ceaa762cc25b6cd89e599a9424d4e1fa98c629",
     "MatchingQueryComplexity/LowerBounds.lean": "189eab708a6cf4b813fbdc6f35f7ac24fdfecf0e35b6165d0873af81d05f0519",
-    "MatchingQueryComplexity/ResidualGraph.lean": "cf22e7e821615d863b4b6f942d87d44c3a89d67dfcb774737046b6e8e5d10b5b",
+    "MatchingQueryComplexity/ResidualGraph.lean": "eeed1d7b0d02f1cf372dd902c88ff6aeea5981dfa0e2ccf3c0341764fa9f8808",
     "MatchingQueryComplexity/Sanity.lean": "354f9da81bc7499271bf12206014c0d60d3c3bb92688cae0d8fcac145f5542a9",
-    "MatchingQueryComplexity/UpperBounds.lean": "bdf2fef777280812c8813a6306551d53e49b3ec9573117d208aad1362ec6f6cc",
-    "MatchingQueryComplexity/Verify.lean": "c18d8976b4df586200f286188cf36d28a7156765661272a92d5b344b5ae8ef36"
+    "MatchingQueryComplexity/UpperBounds.lean": "f99dd666a19cf4c84b9c73ffa516e5d7d0e95d7e7fc50a242b829ac9c4c6753e",
+    "MatchingQueryComplexity/Verify.lean": "f868c27ca81c91345bbc4877928c77248583c71b5484b0e5fb6e2303b84b018c"
   },
   "inputs_sha256": {
-    "MatchingQueryComplexity/Verify.lean": "c18d8976b4df586200f286188cf36d28a7156765661272a92d5b344b5ae8ef36",
+    "MatchingQueryComplexity/Verify.lean": "f868c27ca81c91345bbc4877928c77248583c71b5484b0e5fb6e2303b84b018c",
     "MatchingQueryComplexity.lean": "7a7204fdd8e16b2b3acac880de447bb50d07a11461e9c1001f4374ee5c6f4dfc",
-    "MatchingQueryComplexity/Analytics.lean": "aa4c35cbf26d0f1992764b2f3dcbd967b5789e0db0ea55f9a29e1fcc02c0acbc",
+    "MatchingQueryComplexity/Analytics.lean": "a9437129c570b8e4f256de82c2009c82547d1b69eebb5ab54191fe8cbf08b04f",
     "MatchingQueryComplexity/Corollaries.lean": "fdc0f7f695d3260814401b6e16c013dfb531f98549de47f2a2346feda66f0ac7",
-    "MatchingQueryComplexity/Defs.lean": "fb502ce4001f1762733f304c182d32f5986dccc981bc0d56804175e7600935f6",
+    "MatchingQueryComplexity/Defs.lean": "2ada114f92269eafe8a3586055ceaa762cc25b6cd89e599a9424d4e1fa98c629",
     "MatchingQueryComplexity/LowerBounds.lean": "189eab708a6cf4b813fbdc6f35f7ac24fdfecf0e35b6165d0873af81d05f0519",
-    "MatchingQueryComplexity/ResidualGraph.lean": "cf22e7e821615d863b4b6f942d87d44c3a89d67dfcb774737046b6e8e5d10b5b",
-    "MatchingQueryComplexity/UpperBounds.lean": "bdf2fef777280812c8813a6306551d53e49b3ec9573117d208aad1362ec6f6cc",
+    "MatchingQueryComplexity/ResidualGraph.lean": "eeed1d7b0d02f1cf372dd902c88ff6aeea5981dfa0e2ccf3c0341764fa9f8808",
+    "MatchingQueryComplexity/UpperBounds.lean": "f99dd666a19cf4c84b9c73ffa516e5d7d0e95d7e7fc50a242b829ac9c4c6753e",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "79b9dd1a8f29ecf99b6aaaab3fb758336657c7b0a41acec2051d0ae0c4969ca1"
   },

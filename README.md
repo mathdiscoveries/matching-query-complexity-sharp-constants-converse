@@ -1,4 +1,4 @@
-# Sharp Constants, $O(n^{3/2})$ Window, and Strong Converse for Randomized Matching Reconstruction (Lean 4)
+# Sharp constants for randomized matching reconstruction (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
@@ -32,13 +32,13 @@ This formalization establishes only the sharp leading constants (`(1/4) n^2` for
 | 4 | `MatchingQueryComplexity.clearing_expected_cost_lower_bound` | Clearing-model expected-cost lower bound `s A_n <= E[cost]` |
 | 5 | `MatchingQueryComplexity.clearing_upper_bound_exists` | Single randomized clearing strategy with exact mean `A_n` and sub-Gaussian upper tail |
 | 6 | `MatchingQueryComplexity.clearing_optimal_worst_input_expected_cost` | Exact worst-input clearing optimum `A_n` at success probability `1` |
-| 7 | `MatchingQueryComplexity.worst_case_query_cap_window` | Worst-case query cap in `(c/4) n^2 +/- C n^{3/2}` for fixed `s in (0, 1)` |
+| 7 | `MatchingQueryComplexity.worst_case_query_cap_window` | Least worst-case query cap for reconstructing every input with probability at least `s` lies in `(c/4) n^2 +/- C n^{3/2}`, for fixed `s in (0, 1)` |
 | 8 | `MatchingQueryComplexity.exponential_decay_below_threshold` | For fixed `eps in (0, 1)`, exponential uniform-input decay `<= exp(-alpha n)` for query caps `t <= (1 - eps)(c/4) n^2` and all `n >= N_0`, with `alpha > 0` and `N_0` depending on `eps` and the model |
 | 9 | `MatchingQueryComplexity.worst_input_expected_cost_tradeoff` | Worst-input expected-cost tradeoff `s (c/4) n^2 + O(n)` for `s in [0, 1]` |
 
 ## Module Layout
 
-- `Challenge.lean` — standalone specification (verbatim copy of `MatchingQueryComplexity/Defs.lean` plus the 9 theorem stubs).
+- `Challenge.lean` — standalone specification (verbatim copy of the definitions in `MatchingQueryComplexity/Defs.lean` plus the 9 theorem stubs).
 - `Solution.lean` — re-exports `MatchingQueryComplexity`.
 - `MatchingQueryComplexity/Defs.lean` — models, matchings, adaptive deterministic and randomized strategies, and probability/cost definitions.
 - `MatchingQueryComplexity/Analytics.lean` — algebraic identities for `k_r`, `A_r`, exponential chord bound, rate-function bound, and sub-Gaussian hyperbolic-cosine inequality.
@@ -46,7 +46,7 @@ This formalization establishes only the sharp leading constants (`(1/4) n^2` for
 - `MatchingQueryComplexity/LowerBounds.lean` — fiber equivalence, supermartingale MGF induction, `appendVerify` reconstruction-to-clearing reduction, measurability, and `lintegral` averaging over arbitrary probability spaces.
 - `MatchingQueryComplexity/UpperBounds.lean` — deterministic-pivot randomized greedy strategy, exact stage-by-stage trace, permutation marginal averaging, product MGF upper tail, truncated greedy strategy, and mixed strategy.
 - `MatchingQueryComplexity/Corollaries.lean` — exact clearing optimum, `O(n^{3/2})` transition-window bounds, exponential decay below threshold, and expected-cost tradeoff.
-- `MatchingQueryComplexity/Verify.lean` — `#print axioms` verification of 157 explicitly listed declarations (9 compared theorems and 148 supporting declarations; excluding `Sanity.lean` and unqueried internal helpers).
+- `MatchingQueryComplexity/Verify.lean` — `#print axioms` verification of 157 explicitly listed declarations (the 9 proved library theorems corresponding to the `Challenge.lean` statements selected by `comparator.json`, and 148 supporting declarations; excluding `Sanity.lean` and unqueried internal helpers).
 - `MatchingQueryComplexity/Sanity.lean` — hypothesis-satisfiability witnesses for all 9 compared theorems plus affirmative and negative definition tests.
 
 ## Building & Checking
